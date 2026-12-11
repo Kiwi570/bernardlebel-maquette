@@ -2,15 +2,43 @@
   "nom": "Bernard Lebel",
   "adresse": "https://bernardlebel-maquette.vercel.app",
   "siteActuel": "bernardlebel.ca",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "spectacles", "ateliers", "agence", "soumission"],
-  "actionEntete": { "page": "soumission" },
-  "couleurs": { "fond": "#1E2BB8", "texte": "#FFFFFF", "voile": "#16163A", "ouverture": "#1E2BB8", "menu": "#1E2BB8", "theme": "#1E2BB8" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "spectacles",
+    "ateliers",
+    "agence",
+    "soumission"
+  ],
+  "actionEntete": {
+    "page": "soumission"
+  },
+  "couleurs": {
+    "fond": "#1E2BB8",
+    "texte": "#FFFFFF",
+    "voile": "#16163A",
+    "ouverture": "#1E2BB8",
+    "menu": "#1E2BB8",
+    "theme": "#1E2BB8"
+  },
   "formeVoile": "vague",
-  "contact": { "telephone": "514 937-6702", "telephoneLien": "+15149376702", "email": "info@bernardlebel.ca", "adresse": "Partout au Québec" },
-  "reseaux": { "facebook": "https://www.facebook.com/bernard.lebel.58", "youtube": "https://www.youtube.com/@bernardlebel9907" },
-  "polices": ["/assets/fonts/anybody-latin.woff2", "/assets/fonts/manrope-latin.woff2"],
+  "contact": {
+    "telephone": "514 937-6702",
+    "telephoneLien": "+15149376702",
+    "email": "info@bernardlebel.ca",
+    "adresse": "Partout au Québec"
+  },
+  "reseaux": {
+    "facebook": "https://www.facebook.com/bernard.lebel.58",
+    "youtube": "https://www.youtube.com/@bernardlebel9907"
+  },
+  "polices": [
+    "/assets/fonts/anybody-latin.woff2",
+    "/assets/fonts/manrope-latin.woff2"
+  ],
   "imagePartage": "spectacles-ouverture-1280.webp",
   "curseur": false
 }

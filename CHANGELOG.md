@@ -2,6 +2,11 @@
 
 Chaque version ajoute sa partie en tête de ce fichier, construite en comparant l'archive précédente et la nouvelle, jamais de mémoire.
 
+## v1 corrigée (?v=2, 11 décembre 2026) : audit complet de la version validée
+
+- Accueil, « Il a aussi joué ailleurs » : les pastilles des pays changent de couleur d'un coup au passage de la balle, sans fondu. Pendant le fondu, leur contraste tombait sous 4,5:1, et l'audit complet l'a relevé.
+- Numéro de version des feuilles de style et des scripts passé à 2 : les visiteurs reçoivent la nouvelle version sans vider leur cache.
+
 ## v1 (11 décembre 2026) : la base
 
 - **Direction « Le numéro »** : bleu piste, blanc, bleu nuit, jaune projecteur et rouge balle. Titres Anybody en capitales qui s'étirent à leur arrivée, texte Manrope, polices hébergées avec le site. Logo du chapeau, des lunettes et du nœud papillon redessiné en vectoriel.

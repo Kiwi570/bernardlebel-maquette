@@ -78,6 +78,13 @@
           "debut": "2026-12-11T15:18:59+01:00",
           "fin": "2026-12-11T15:20:31+01:00",
           "horloge": true
+        },
+        {
+          "etape": "audit complet de la version validée",
+          "budget": 0,
+          "debut": "2026-12-11T15:21:39+01:00",
+          "fin": "",
+          "horloge": true
         }
       ],
       "attentes": [
@@ -113,8 +120,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 32,
-        "passes": 6,
-        "minutesDePasses": 64,
+        "passes": 7,
+        "minutesDePasses": 85,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -212,6 +219,21 @@
             "aRegarder": 2,
             "statut": "complet",
             "parControle": {}
+          },
+          {
+            "id": "20261211-152139-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-11T15:21:39+01:00",
+            "fin": "2026-12-11T15:42:28+01:00",
+            "minutes": 20.8,
+            "echecs": 1,
+            "aRegarder": 21,
+            "statut": "échecs",
+            "parControle": {
+              "accessibilité (axe) : color-contrast": 1
+            }
           }
         ],
         "premierPassage": {
@@ -228,6 +250,48 @@
             "lien profond": 11
           }
         }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": null,
+        "passes": 1,
+        "minutesDePasses": 8,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261211-154253-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "fichiers,mesures,films",
+            "debut": "2026-12-11T15:42:53+01:00",
+            "fin": "2026-12-11T15:50:39+01:00",
+            "minutes": 7.8,
+            "echecs": 0,
+            "aRegarder": 20,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ]
       },
       "effetsRetires": [],
       "notes": ""

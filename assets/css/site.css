@@ -185,7 +185,7 @@ html.js:not(.secours):is([data-arrivee="intro"], [data-arrivee="voile"]):not(.mo
 .tournee-arc { position: absolute; left: 0; top: 0; width: 100%; height: 160px; overflow: visible; }
 .tournee-balle { position: absolute; left: 0; top: 0; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: var(--rouge); box-shadow: inset -4px -5px 0 rgba(0,0,0,.18); will-change: transform; }
 .tournee-pays { list-style: none; margin: 0; padding: 0; }
-.tournee-pays li { position: absolute; top: 166px; left: calc((var(--i) + 1) / 7 * 100%); transform: translateX(-50%); font-weight: 800; white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: #ffffff1f; transition: background-color .3s, color .3s; }
+.tournee-pays li { position: absolute; top: 166px; left: calc((var(--i) + 1) / 7 * 100%); transform: translateX(-50%); font-weight: 800; white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: #ffffff1f; }
 .tournee-pays li:nth-child(even) { top: 202px; }
 .tournee-pays li:last-child { transform: translateX(-100%); }
 .tournee-pays li.on { background: var(--jaune); color: var(--nuit); }

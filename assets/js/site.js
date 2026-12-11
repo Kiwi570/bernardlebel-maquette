@@ -3,7 +3,7 @@
    Chaque effet propre porte data-effet="nom-du-plan" :
    jonglerie (le moment), lettres-qui-s-etirent, cartes-magicien, tournee-du-monde, cotes-de-scene, quille-qui-tourne,
    ruban-clients (CSS), mosaique-rebond, chapeau-bouton, dosage-cirque-magie, accessoires-qui-tombent, balles-des-etapes. */
-import { demarrer, boucle, versObjet, quand, aller } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet, quand, aller } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;

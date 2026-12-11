@@ -1,14 +1,18 @@
 {
- "id": "20261211-151446-standard-cible",
- "date": "2026-12-11T14:18:25.162Z",
- "date_locale": "2026-12-11T15:18:25+01:00",
- "niveau": "standard",
- "pages": "/agence",
- "etapes": "toutes",
- "version": "1",
+ "id": "20261211-154253-complet-partiel",
+ "date": "2026-12-11T14:50:39.068Z",
+ "date_locale": "2026-12-11T15:50:39+01:00",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films"
+ ],
+ "version": "2",
  "echecs": 0,
- "aRegarder": 2,
- "nonLances": 1,
+ "aRegarder": 20,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }
