@@ -1,0 +1,14 @@
+[
+  { "id": "valises", "titre": "M. Ben sort ses valises", "publics": ["famille"], "public": "Tous publics · écoles, services de garde, municipalités", "resume": "Spectacle passe-partout mêlant jonglerie, magie et humour, très adaptable.", "image": "spec-valises",
+    "fiche": [["Public", "Primaire (4 à 12 ans) et familles"], ["Durée", "50 à 60 min"], ["Au programme", "Jonglerie énergique, diabolo, magie loufoque, équilibre ; des spectateurs deviennent assistants"], ["Versions", "Cirque 85 % et magie 15 %, ou cirque 60 % et magie 40 %"]] },
+  { "id": "apprenti", "titre": "L'apprenti et son mentor !", "publics": ["famille"], "public": "Jeune public et familles", "resume": "Un cirque sur la transmission et les apprentissages, porteur de belles valeurs.", "image": "spec-apprenti" },
+  { "id": "cousins", "titre": "Les Cousins", "publics": ["famille"], "public": "Jeune public et familles", "resume": "Un duo de jonglerie, de jeux de mots et d'interaction, dans une ambiance familiale.", "image": "spec-cousins" },
+  { "id": "mario", "titre": "Mario, Mario, Bernard, Bernard", "publics": ["famille"], "public": "Tout public", "resume": "De la magie avec des animaux et de la jonglerie comique.", "image": "spec-mario" },
+  { "id": "zebulon", "titre": "M. Zébulon et Philémon", "publics": ["famille"], "public": "Jeune public et familles", "resume": "La suite de L'apprenti et son mentor : Philémon devient le partenaire de Monsieur Zébulon. Cirque, jonglerie, diabolos et monocycles, dans une aventure entièrement autonome.", "affiche": "monocycle" },
+  { "id": "mille-et-un-tours", "titre": "Les 1001 tours de Monsieur Ben", "publics": ["petite"], "public": "Petite enfance · CPE et garderies", "resume": "Monsieur Ben est jongleur, magicien et clown : un spectacle participatif où les assistants deviennent complices de ses exploits.", "image": "spec-mille",
+    "fiche": [["Public", "8 ans et moins : CPE, garderies, écoles primaires, familles"], ["Durée", "45 à 60 min"], ["Au programme", "Numéros musicaux et numéros de participation"]] },
+  { "id": "en-visite", "titre": "Monsieur Ben en visite", "publics": ["aines"], "public": "Aînés · résidences et CHSLD", "resume": "Un fantaisiste espiègle qui jongle, amuse et surprend avec humour et magie.", "image": "spec-visite" },
+  { "id": "apprenti-noel", "titre": "L'apprenti et son mentor, version Noël !", "publics": ["noel"], "public": "Temps des fêtes", "resume": "Un spectacle de Noël amusant et drôle : deux comparses attendent l'arrivée de Noël.", "affiche": "etoile" },
+  { "id": "cousin-noel", "titre": "Cousin Cousin, Fêtons Noël !", "publics": ["noel"], "public": "Temps des fêtes", "resume": "Jonglerie et monocycle pour le temps des fêtes.", "affiche": "flocon" },
+  { "id": "noel-monsieur-ben", "titre": "Fêtons Noël avec Monsieur Ben", "publics": ["noel"], "public": "Temps des fêtes", "resume": "Bonne humeur et magie du temps des fêtes garanties !", "affiche": "cadeau" }
+]

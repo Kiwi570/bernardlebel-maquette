@@ -1,0 +1,43 @@
+[
+  { "id": "ecole", "balle": "École", "couleur": "#FFC93C", "titre": "Pour une école primaire ou secondaire",
+    "offres": [
+      { "type": "Spectacle", "nom": "M. Ben sort ses valises", "detail": "Jonglerie, diabolo, magie loufoque et équilibre. Primaire (4 à 12 ans), 50 à 60 min.", "page": "spectacles", "ancre": "valises" },
+      { "type": "Atelier", "nom": "Culture-Éducation", "detail": "Subvention disponible.", "page": "ateliers", "ancre": "ecoles" },
+      { "type": "Atelier", "nom": "On bouge par la jonglerie", "detail": "Découvrir le plaisir de bouger autrement.", "page": "ateliers", "ancre": "ecoles" }
+    ],
+    "note": "Sonorisation incluse en milieu scolaire." },
+  { "id": "cpe", "balle": "CPE", "couleur": "#FF5A3C", "titre": "Pour un CPE ou une garderie",
+    "offres": [
+      { "type": "Spectacle", "nom": "Les 1001 tours de Monsieur Ben", "detail": "Magie, jonglerie et clownerie participatives. 8 ans et moins, 45 à 60 min.", "page": "spectacles", "ancre": "mille-et-un-tours" },
+      { "type": "Spectacle", "nom": "Fêtons Noël avec Monsieur Ben", "detail": "Bonne humeur et magie du temps des fêtes.", "page": "spectacles", "ancre": "noel-monsieur-ben" },
+      { "type": "Atelier", "nom": "Ateliers guidés", "detail": "Pour les garderies et les groupes organisés.", "page": "ateliers", "ancre": "formules" }
+    ],
+    "note": "Montage en 5 minutes après un pré-montage." },
+  { "id": "camp", "balle": "Camp de jour", "couleur": "#FFFFFF", "titre": "Pour un camp de jour ou un service de garde",
+    "offres": [
+      { "type": "Atelier", "nom": "Place au cirque", "detail": "Pour le plaisir de bouger.", "page": "ateliers", "ancre": "camps" },
+      { "type": "Atelier", "nom": "Parfaitement Magie", "detail": "Initiation à la magie, clé en main.", "page": "ateliers", "ancre": "camps" },
+      { "type": "Spectacle", "nom": "Les Cousins", "detail": "Duo de jonglerie, jeux de mots et interaction.", "page": "spectacles", "ancre": "cousins" }
+    ],
+    "note": "Les ateliers guidés se combinent en journée complète, matériel inclus." },
+  { "id": "ville", "balle": "Ville ou festival", "couleur": "#7FD8FF", "titre": "Pour une municipalité ou un festival",
+    "offres": [
+      { "type": "Atelier libre", "nom": "Viens essayer le cirque", "detail": "Libre, festif et accessible à tous, en plateaux ou en kiosques.", "page": "ateliers", "ancre": "formules" },
+      { "type": "Artistes", "nom": "Amuseurs publics", "detail": "Jongleurs, magiciens, échassiers, ballounistes.", "page": "agence", "ancre": "amuseurs" },
+      { "type": "Spectacle", "nom": "Mario, Mario, Bernard, Bernard", "detail": "Magie avec animaux et jonglerie comique, tout public.", "page": "spectacles", "ancre": "mario" }
+    ],
+    "note": "À l'intérieur comme à l'extérieur." },
+  { "id": "aines", "balle": "Aînés", "couleur": "#FFC93C", "titre": "Pour une résidence ou un CHSLD",
+    "offres": [
+      { "type": "Spectacle", "nom": "Monsieur Ben en visite", "detail": "Un fantaisiste espiègle qui jongle, amuse et surprend avec humour et magie.", "page": "spectacles", "ancre": "en-visite" },
+      { "type": "Spectacle", "nom": "Fêtons Noël avec Monsieur Ben", "detail": "Bonne humeur et magie du temps des fêtes.", "page": "spectacles", "ancre": "noel-monsieur-ben" }
+    ],
+    "note": "Micros-casques fournis au besoin." },
+  { "id": "entreprise", "balle": "Entreprise", "couleur": "#FF5A3C", "titre": "Pour une entreprise ou un événement",
+    "offres": [
+      { "type": "Atelier", "nom": "Team building", "detail": "L'apprentissage de la jonglerie en équipe.", "page": "ateliers", "ancre": "villes" },
+      { "type": "Artistes", "nom": "Animation ambulante", "detail": "Caricature, statue vivante, mime, serveurs gaffeurs.", "page": "agence", "ancre": "ambulante" },
+      { "type": "Artistes", "nom": "Artistes de cirque", "detail": "Cerceau aérien, tissus, mât chinois, cracheur de feu.", "page": "agence", "ancre": "cirque" }
+    ],
+    "note": "Bernard Lebel est aussi agent d'artistes." }
+]

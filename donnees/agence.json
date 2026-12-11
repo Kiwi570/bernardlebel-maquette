@@ -1,0 +1,10 @@
+[
+  { "id": "amuseurs", "nom": "Amuseurs publics", "tuile": "tuile-amuseurs", "photos": [["ag-monocycle", "Monocycliste"], ["ag-magicien", "Magicien"], ["ag-jongleuse", "Jongleuse"]],
+    "numeros": ["Échassiers", "Magiciens", "Magicien distingué", "Diaboliste", "Jongleurs et jongleuses", "Ballounistes", "Clowns", "Monocyclistes", "Monocycliste girafe", "Maquillage de fantaisie"] },
+  { "id": "cirque", "nom": "Artistes de cirque", "tuile": "tuile-cirque", "photos": [["ag-cerceau", "Cerceau aérien"], ["ag-feu", "Cracheur de feu"], ["ag-fees", "Fées lumineuses"]],
+    "numeros": ["Cerceau aérien", "Tissus", "Mât chinois", "Trapèze triangle en trio", "Trampoline", "High fall", "Cracheur de feu", "Fées lumineuses", "Cirque pour jeune public"] },
+  { "id": "musiciens", "nom": "Musiciens de rue", "tuile": "tuile-musiciens", "photos": [["ag-fanfare", "Fanfare"], ["ag-orgue", "Orgue de barbarie"]],
+    "numeros": ["Dixie", "Fanfare", "Orgue de barbarie", "Accordéoniste", "Sonorisateur de scène"] },
+  { "id": "ambulante", "nom": "Animation ambulante et personnages", "tuile": "tuile-ambulante", "photos": [["ag-mimes", "Mimes"], ["ag-serveurs", "Serveurs gaffeurs"], ["ag-robot", "Robot lumineux"], ["ag-voyante", "Diseuse de bonne aventure"]],
+    "numeros": ["Caricature", "Mimes", "Statue vivante", "Personnage de pirate", "Personnages hivernaux", "Père Noël et ses lutins", "Robot lumineux", "Serveurs gaffeurs", "Vélocipède", "Tennis man", "Diseuse de bonne aventure", "Kermesse"] }
+]

@@ -1,0 +1,10 @@
+[
+  { "id": "ecoles", "public": "Écoles", "image": "atelier-echange", "alt": "Deux jongleurs s'échangent des balles",
+    "ateliers": [ ["Didactique sur mesure", "Génial pour les élèves, enrichissant pour les profs."], ["Culture-Éducation", "Subvention disponible."], ["On bouge par la jonglerie", "Découvrir le plaisir de bouger autrement."], ["Clown Action", "Le jeu clownesque au service de la confiance en soi et du travail d'équipe."], ["CirqueXpérience", "Explorer, apprendre et s'amuser."], ["Atelier sur mesure", "Créons ensemble votre concept."] ] },
+  { "id": "camps", "public": "Camps de jour et services de garde", "image": "atelier-assiettes", "alt": "Des enfants en équilibre font tourner des assiettes chinoises",
+    "ateliers": [ ["Place au cirque", "Pour le plaisir de bouger."], ["Drôlement Clown", "Le jeu clownesque au service de la confiance en soi et du travail d'équipe."], ["Parfaitement Magie", "Initiation à la magie, clé en main."], ["CirqueXpérience", "Explorer, apprendre et s'amuser."], ["Viens essayer le cirque", "L'atelier libre, à votre camp."], ["Atelier sur mesure", "Créons ensemble votre concept."] ] },
+  { "id": "villes", "public": "Municipalités, festivals et entreprises", "image": "atelier-gymnase", "alt": "Un atelier de cirque dans un grand gymnase",
+    "ateliers": [ ["Viens essayer le cirque", "Libre, festif et accessible à tous, en plateaux ou en kiosques."], ["CirqueXpérience", "Explorer, apprendre et s'amuser."], ["Team building", "L'apprentissage de la jonglerie en équipe."], ["Atelier sur mesure", "Créons ensemble votre concept."] ] },
+  { "id": "particuliers", "public": "Particuliers", "image": "atelier-lancer", "alt": "Un enfant lance une balle dans un jeu d'adresse",
+    "ateliers": [ ["Coaching et accompagnement", "L'accompagnement vous permet de progresser rapidement."] ] }
+]

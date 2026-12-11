@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bernard Lebel · Spectacles de cirque, jonglerie et magie au Québec</title>
+<meta name="description" content="Jongleur, magicien et agent d&#39;artistes depuis plus de 25 ans : spectacles, ateliers de cirque et amuseurs pour écoles, CPE, camps de jour, villes, festivals, aînés et entreprises.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bernardlebel-maquette.vercel.app/">
+<style>:root{--fond:#1E2BB8;--texte:#FFFFFF;--voile-fond:#16163A;--ouverture-fond:#1E2BB8;--menu-fond:#1E2BB8}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Anybody';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Anybody secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E2BB8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bernard Lebel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Bernard Lebel · Spectacles de cirque, jonglerie et magie au Québec">
+<meta property="og:description" content="Jongleur, magicien et agent d&#39;artistes depuis plus de 25 ans : spectacles, ateliers de cirque et amuseurs pour écoles, CPE, camps de jour, villes, festivals, aînés et entreprises.">
+<meta property="og:url" content="https://bernardlebel-maquette.vercel.app/">
+<meta property="og:image" content="https://bernardlebel-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Monsieur Ben, chapeau melon rouge et main levée, sur fond bleu">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Bernard Lebel","alternateName":"Monsieur Ben","url":"https://bernardlebel-maquette.vercel.app/","telephone":"+1-514-937-6702","email":"info@bernardlebel.ca","areaServed":"Québec","description":"Jongleur, magicien, agent d'artistes et concepteur d'ateliers de cirque au Québec : spectacles pour écoles, CPE, camps de jour, municipalités, festivals, aînés et entreprises.","sameAs":["https://www.facebook.com/bernard.lebel.58","https://www.youtube.com/@bernardlebel9907"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-jongle"><span class="ob ob1"></span><span class="ob ob2"></span><span class="ouverture-balle" data-ouverture-objet></span></div>
+  <p class="ouverture-nom">Bernard Lebel</p>
+  <p class="ouverture-ligne">Jongleur · magicien · agent d&#39;artistes</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Bernard Lebel" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom">Bernard Lebel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission">Soumission</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Demander une soumission</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles">Spectacles</a></li><li style="--i:2"><a href="/ateliers" class="menu-lien" data-libelle="Ateliers">Ateliers</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li style="--i:4"><a href="/soumission" class="menu-lien" data-libelle="Soumission">Soumission</a></li></ul>
+  <p><a class="bouton" href="tel:+15149376702">Appeler 514 937-6702</a></p>
+  <p class="menu-region">Partout au Québec</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="moment ecran" id="debut" data-moment>
+  <div class="moment-texte">
+    <p class="surtitre">Bernard Lebel, alias Monsieur Ben</p>
+    <h1 class="titre-geant" data-anime="gsap"><span class="tl" data-effet="lettres-qui-s-etirent">Le cirque</span> <span class="tl" data-effet="lettres-qui-s-etirent">taillé pour</span> <span class="tl tl--jaune" data-effet="lettres-qui-s-etirent">votre public</span></h1>
+    <p class="moment-actions">
+      <a class="bouton" href="/soumission" data-libelle="Soumission" data-action-principale data-soumission-lien data-survol="magnetique">Demander une soumission</a>
+      <span class="moment-info" data-info-cle>Plus de 25 ans de métier · partout au Québec</span>
+    </p>
+    <div class="offre" data-offre>
+      <div class="offre-volet offre-choix is-actif" data-volet="choix">
+        <p class="offre-consigne">Attrapez une balle, ou choisissez votre public :</p>
+        <ul class="puces"><li><button type="button" class="puce" data-public="ecole" aria-pressed="false" aria-controls="offre-ecole" style="--c:#FFC93C"><span class="puce-point" aria-hidden="true"></span>École</button></li><li><button type="button" class="puce" data-public="cpe" aria-pressed="false" aria-controls="offre-cpe" style="--c:#FF5A3C"><span class="puce-point" aria-hidden="true"></span>CPE</button></li><li><button type="button" class="puce" data-public="camp" aria-pressed="false" aria-controls="offre-camp" style="--c:#FFFFFF"><span class="puce-point" aria-hidden="true"></span>Camp de jour</button></li><li><button type="button" class="puce" data-public="ville" aria-pressed="false" aria-controls="offre-ville" style="--c:#7FD8FF"><span class="puce-point" aria-hidden="true"></span>Ville ou festival</button></li><li><button type="button" class="puce" data-public="aines" aria-pressed="false" aria-controls="offre-aines" style="--c:#FFC93C"><span class="puce-point" aria-hidden="true"></span>Aînés</button></li><li><button type="button" class="puce" data-public="entreprise" aria-pressed="false" aria-controls="offre-entreprise" style="--c:#FF5A3C"><span class="puce-point" aria-hidden="true"></span>Entreprise</button></li></ul>
+      </div>
+      <div class="offre-volet offre-panneau" id="offre-ecole" data-volet="ecole" role="region" aria-label="Pour une école primaire ou secondaire">
+        <p class="offre-titre"><span class="puce-point" style="--c:#FFC93C" aria-hidden="true"></span>Pour une école primaire ou secondaire</p>
+        <ul class="offre-liste"><li><span class="offre-type">Spectacle</span> <a href="/spectacles#valises" class="offre-nom" data-libelle="Spectacles">M. Ben sort ses valises</a> <span class="offre-detail">Jonglerie, diabolo, magie loufoque et équilibre. Primaire (4 à 12 ans), 50 à 60 min.</span></li><li><span class="offre-type">Atelier</span> <a href="/ateliers#ecoles" class="offre-nom" data-libelle="Ateliers">Culture-Éducation</a> <span class="offre-detail">Subvention disponible.</span></li><li><span class="offre-type">Atelier</span> <a href="/ateliers#ecoles" class="offre-nom" data-libelle="Ateliers">On bouge par la jonglerie</a> <span class="offre-detail">Découvrir le plaisir de bouger autrement.</span></li></ul>
+        <p class="offre-note">Sonorisation incluse en milieu scolaire.</p>
+        <p class="offre-boutons"><a class="bouton bouton--petit" href="/soumission?public=ecole" data-libelle="Soumission">Demander pour ce public</a><button type="button" class="lien-bouton" data-changer>Changer de public</button></p>
+      </div><div class="offre-volet offre-panneau" id="offre-cpe" data-volet="cpe" role="region" aria-label="Pour un CPE ou une garderie">
+        <p class="offre-titre"><span class="puce-point" style="--c:#FF5A3C" aria-hidden="true"></span>Pour un CPE ou une garderie</p>
+        <ul class="offre-liste"><li><span class="offre-type">Spectacle</span> <a href="/spectacles#mille-et-un-tours" class="offre-nom" data-libelle="Spectacles">Les 1001 tours de Monsieur Ben</a> <span class="offre-detail">Magie, jonglerie et clownerie participatives. 8 ans et moins, 45 à 60 min.</span></li><li><span class="offre-type">Spectacle</span> <a href="/spectacles#noel-monsieur-ben" class="offre-nom" data-libelle="Spectacles">Fêtons Noël avec Monsieur Ben</a> <span class="offre-detail">Bonne humeur et magie du temps des fêtes.</span></li><li><span class="offre-type">Atelier</span> <a href="/ateliers#formules" class="offre-nom" data-libelle="Ateliers">Ateliers guidés</a> <span class="offre-detail">Pour les garderies et les groupes organisés.</span></li></ul>
+        <p class="offre-note">Montage en 5 minutes après un pré-montage.</p>
+        <p class="offre-boutons"><a class="bouton bouton--petit" href="/soumission?public=cpe" data-libelle="Soumission">Demander pour ce public</a><button type="button" class="lien-bouton" data-changer>Changer de public</button></p>
+      </div><div class="offre-volet offre-panneau" id="offre-camp" data-volet="camp" role="region" aria-label="Pour un camp de jour ou un service de garde">
+        <p class="offre-titre"><span class="puce-point" style="--c:#FFFFFF" aria-hidden="true"></span>Pour un camp de jour ou un service de garde</p>
+        <ul class="offre-liste"><li><span class="offre-type">Atelier</span> <a href="/ateliers#camps" class="offre-nom" data-libelle="Ateliers">Place au cirque</a> <span class="offre-detail">Pour le plaisir de bouger.</span></li><li><span class="offre-type">Atelier</span> <a href="/ateliers#camps" class="offre-nom" data-libelle="Ateliers">Parfaitement Magie</a> <span class="offre-detail">Initiation à la magie, clé en main.</span></li><li><span class="offre-type">Spectacle</span> <a href="/spectacles#cousins" class="offre-nom" data-libelle="Spectacles">Les Cousins</a> <span class="offre-detail">Duo de jonglerie, jeux de mots et interaction.</span></li></ul>
+        <p class="offre-note">Les ateliers guidés se combinent en journée complète, matériel inclus.</p>
+        <p class="offre-boutons"><a class="bouton bouton--petit" href="/soumission?public=camp" data-libelle="Soumission">Demander pour ce public</a><button type="button" class="lien-bouton" data-changer>Changer de public</button></p>
+      </div><div class="offre-volet offre-panneau" id="offre-ville" data-volet="ville" role="region" aria-label="Pour une municipalité ou un festival">
+        <p class="offre-titre"><span class="puce-point" style="--c:#7FD8FF" aria-hidden="true"></span>Pour une municipalité ou un festival</p>
+        <ul class="offre-liste"><li><span class="offre-type">Atelier libre</span> <a href="/ateliers#formules" class="offre-nom" data-libelle="Ateliers">Viens essayer le cirque</a> <span class="offre-detail">Libre, festif et accessible à tous, en plateaux ou en kiosques.</span></li><li><span class="offre-type">Artistes</span> <a href="/agence#amuseurs" class="offre-nom" data-libelle="Agence d&#39;artistes">Amuseurs publics</a> <span class="offre-detail">Jongleurs, magiciens, échassiers, ballounistes.</span></li><li><span class="offre-type">Spectacle</span> <a href="/spectacles#mario" class="offre-nom" data-libelle="Spectacles">Mario, Mario, Bernard, Bernard</a> <span class="offre-detail">Magie avec animaux et jonglerie comique, tout public.</span></li></ul>
+        <p class="offre-note">À l&#39;intérieur comme à l&#39;extérieur.</p>
+        <p class="offre-boutons"><a class="bouton bouton--petit" href="/soumission?public=ville" data-libelle="Soumission">Demander pour ce public</a><button type="button" class="lien-bouton" data-changer>Changer de public</button></p>
+      </div><div class="offre-volet offre-panneau" id="offre-aines" data-volet="aines" role="region" aria-label="Pour une résidence ou un CHSLD">
+        <p class="offre-titre"><span class="puce-point" style="--c:#FFC93C" aria-hidden="true"></span>Pour une résidence ou un CHSLD</p>
+        <ul class="offre-liste"><li><span class="offre-type">Spectacle</span> <a href="/spectacles#en-visite" class="offre-nom" data-libelle="Spectacles">Monsieur Ben en visite</a> <span class="offre-detail">Un fantaisiste espiègle qui jongle, amuse et surprend avec humour et magie.</span></li><li><span class="offre-type">Spectacle</span> <a href="/spectacles#noel-monsieur-ben" class="offre-nom" data-libelle="Spectacles">Fêtons Noël avec Monsieur Ben</a> <span class="offre-detail">Bonne humeur et magie du temps des fêtes.</span></li></ul>
+        <p class="offre-note">Micros-casques fournis au besoin.</p>
+        <p class="offre-boutons"><a class="bouton bouton--petit" href="/soumission?public=aines" data-libelle="Soumission">Demander pour ce public</a><button type="button" class="lien-bouton" data-changer>Changer de public</button></p>
+      </div><div class="offre-volet offre-panneau" id="offre-entreprise" data-volet="entreprise" role="region" aria-label="Pour une entreprise ou un événement">
+        <p class="offre-titre"><span class="puce-point" style="--c:#FF5A3C" aria-hidden="true"></span>Pour une entreprise ou un événement</p>
+        <ul class="offre-liste"><li><span class="offre-type">Atelier</span> <a href="/ateliers#villes" class="offre-nom" data-libelle="Ateliers">Team building</a> <span class="offre-detail">L&#39;apprentissage de la jonglerie en équipe.</span></li><li><span class="offre-type">Artistes</span> <a href="/agence#ambulante" class="offre-nom" data-libelle="Agence d&#39;artistes">Animation ambulante</a> <span class="offre-detail">Caricature, statue vivante, mime, serveurs gaffeurs.</span></li><li><span class="offre-type">Artistes</span> <a href="/agence#cirque" class="offre-nom" data-libelle="Agence d&#39;artistes">Artistes de cirque</a> <span class="offre-detail">Cerceau aérien, tissus, mât chinois, cracheur de feu.</span></li></ul>
+        <p class="offre-note">Bernard Lebel est aussi agent d&#39;artistes.</p>
+        <p class="offre-boutons"><a class="bouton bouton--petit" href="/soumission?public=entreprise" data-libelle="Soumission">Demander pour ce public</a><button type="button" class="lien-bouton" data-changer>Changer de public</button></p>
+      </div>
+    </div>
+  </div>
+  <div class="scene-jongle" data-scene-jongle data-iris-centre>
+    <figure class="media jongle-ben" data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ben-jongleur-1280.webp" srcset="/assets/images/ben-jongleur-640.webp 640w, /assets/images/ben-jongleur-960.webp 960w, /assets/images/ben-jongleur-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 55vw" alt="Bernard Lebel en Monsieur Ben, la main levée" width="1280" height="960" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <div class="balles" aria-hidden="true"><button type="button" class="balle" data-effet="jonglerie" tabindex="-1" data-public="ecole" data-i="0" style="--c:#FFC93C"><span>École</span></button><button type="button" class="balle" data-effet="jonglerie" tabindex="-1" data-public="cpe" data-i="1" style="--c:#FF5A3C"><span>CPE</span></button><button type="button" class="balle" data-effet="jonglerie" tabindex="-1" data-public="camp" data-i="2" style="--c:#FFFFFF"><span>Camp de jour</span></button><button type="button" class="balle" data-effet="jonglerie" tabindex="-1" data-public="ville" data-i="3" style="--c:#7FD8FF"><span>Ville ou festival</span></button><button type="button" class="balle" data-effet="jonglerie" tabindex="-1" data-public="aines" data-i="4" style="--c:#FFC93C"><span>Aînés</span></button><button type="button" class="balle" data-effet="jonglerie" tabindex="-1" data-public="entreprise" data-i="5" style="--c:#FF5A3C"><span>Entreprise</span></button></div>
+  </div>
+</section>
+<section class="metiers fond-blanc" id="metiers">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 class="titre-section" data-anime="lignes">Spectacles, ateliers, artistes</h2>
+      <p data-anime>Trois façons de faire entrer le cirque chez vous. Retournez les cartes.</p>
+    </div>
+    <ul class="cartes-magie" data-effet="cartes-magicien">
+      <li class="carte-magie" style="--i:0">
+        <div class="carte-magie-int">
+          <div class="carte-face">
+            <figure class="media carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/metier-spectacles-640.webp" srcset="/assets/images/metier-spectacles-480.webp 480w, /assets/images/metier-spectacles-640.webp 640w" sizes="(max-width: 760px) 90vw, 30vw" alt="Monsieur Ben en scène devant un mur de briques, une valise et deux balles jaunes" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+            <div class="carte-texte"><h3>Spectacles</h3><p>Dix spectacles de jonglerie, de magie et d&#39;humour, du CPE à la résidence d&#39;aînés.</p><a href="/spectacles" class="carte-lien" data-libelle="Spectacles">Voir Spectacles</a></div>
+          </div>
+          <div class="carte-dos" data-face="dos" aria-hidden="true"><img src="/assets/images/logo.svg" alt="" width="88" height="88"></div>
+        </div>
+      </li><li class="carte-magie" style="--i:1">
+        <div class="carte-magie-int">
+          <div class="carte-face">
+            <figure class="media carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/metier-ateliers-640.webp" srcset="/assets/images/metier-ateliers-480.webp 480w, /assets/images/metier-ateliers-640.webp 640w" sizes="(max-width: 760px) 90vw, 30vw" alt="Des enfants font tourner des assiettes chinoises dans un gymnase" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+            <div class="carte-texte"><h3>Ateliers de cirque</h3><p>Jonglerie, équilibre, clown et magie, en atelier libre ou guidé.</p><a href="/ateliers" class="carte-lien" data-libelle="Ateliers">Voir Ateliers de cirque</a></div>
+          </div>
+          <div class="carte-dos" data-face="dos" aria-hidden="true"><img src="/assets/images/logo.svg" alt="" width="88" height="88"></div>
+        </div>
+      </li><li class="carte-magie" style="--i:2">
+        <div class="carte-magie-int">
+          <div class="carte-face">
+            <figure class="media carte-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/metier-agence-640.webp" srcset="/assets/images/metier-agence-480.webp 480w, /assets/images/metier-agence-640.webp 640w" sizes="(max-width: 760px) 90vw, 30vw" alt="Deux échassiers costumés lors d&#39;une fête en plein air" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+            <div class="carte-texte"><h3>Agence d&#39;artistes</h3><p>Échassiers, magiciens, acrobates, musiciens de rue : l&#39;affiche de votre événement.</p><a href="/agence" class="carte-lien" data-libelle="Agence d&#39;artistes">Voir Agence d&#39;artistes</a></div>
+          </div>
+          <div class="carte-dos" data-face="dos" aria-hidden="true"><img src="/assets/images/logo.svg" alt="" width="88" height="88"></div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="ben" id="monsieur-ben">
+  <div class="conteneur ben-grille">
+    <div class="ben-texte">
+      <h2 class="titre-section" data-anime="lignes">Monsieur Ben, c&#39;est Bernard</h2>
+      <p data-anime>Artiste-jongleur, amuseur public, artiste de scène, de rue, de cirque et de cabaret : plus de 25 ans de spectacle, d&#39;enseignement du cirque et d&#39;amusement public, pour le jeune public comme pour le grand public.</p>
+      <ul class="ben-chiffres" data-anime="cascade">
+        <li><span class="ben-n" data-compteur="25">25</span><span class="ben-plus">+</span> <span>ans de métier</span></li>
+        <li><span class="ben-n" data-compteur="9">9</span> <span>ans à la direction artistique du Mondial des amuseurs publics</span></li>
+        <li><span class="ben-n" data-compteur="3">3</span> <span>ans à la présidence des Jongleurs Associés du Québec</span></li>
+      </ul>
+      <p class="ben-livre" data-anime>Auteur d&#39;un livre sur la jonglerie (1997) et créateur de jonglerie.ca.</p>
+    </div>
+    <figure class="media ben-photo" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ben-quilles-960.webp" srcset="/assets/images/ben-quilles-480.webp 480w, /assets/images/ben-quilles-640.webp 640w, /assets/images/ben-quilles-960.webp 960w" sizes="(max-width: 760px) 92vw, 46vw" alt="Bernard Lebel en veston blanc, trois quilles en l&#39;air" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div class="conteneur tournee" data-effet="tournee-du-monde">
+    <p class="tournee-titre">Il a aussi joué ailleurs :</p>
+    <div class="tournee-piste">
+      <svg class="tournee-arc" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 150 Q 86 10 171 150 Q 257 10 343 150 Q 429 10 514 150 Q 600 10 686 150 Q 771 10 857 150 Q 943 10 1029 150 Q 1114 10 1200 150" fill="none" stroke="#FFC93C" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+      <span class="tournee-balle" aria-hidden="true"></span>
+      <ol class="tournee-pays"><li style="--i:0">Canada anglais</li><li style="--i:1">Saint-Pierre-et-Miquelon</li><li style="--i:2">Martinique</li><li style="--i:3">France</li><li style="--i:4">Suisse</li><li style="--i:5">Arabie saoudite</li><li style="--i:6">Japon</li></ol>
+    </div>
+  </div>
+</section>
+<section class="chez" id="chez-vous">
+  <figure class="media chez-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:60% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-chez-vous-mobile-640.webp 640w, /assets/images/grok/accueil-chez-vous-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-chez-vous-1280.webp" srcset="/assets/images/grok/accueil-chez-vous-640.webp 640w, /assets/images/grok/accueil-chez-vous-1280.webp 1280w, /assets/images/grok/accueil-chez-vous-1920.webp 1920w" sizes="100vw" alt="Une salle polyvalente vide au plancher de bois, avec quelques accessoires de cirque posés au sol, prête pour un spectacle" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur chez-grille">
+    <div class="chez-carte fond-blanc">
+      <h2 class="titre-section" data-anime="lignes">Chez vous, en cinq minutes</h2>
+      <p data-anime>M. Ben sort ses valises et Les 1001 tours sont des spectacles « valise » : peu d&#39;installation, à l&#39;intérieur comme à l&#39;extérieur.</p>
+      <div class="chez-plan" data-effet="cotes-de-scene" data-visuel>
+        <svg viewBox="-12 0 372 232" role="img" aria-label="Plan de la scène : 15 pi de largeur, 12 pi de profondeur, 10 pi de hauteur" focusable="false">
+          <g class="plan-scene"><path d="M60 150 L180 200 L320 140 L200 95 Z" fill="#E9EBFB"/><path d="M60 150 L60 60 L200 10 L200 95 Z" fill="#1E2BB8" opacity=".12"/><path d="M200 95 L200 10 L320 55 L320 140 Z" fill="#1E2BB8" opacity=".2"/></g>
+          <g class="plan-cotes" fill="none" stroke="#16163A" stroke-width="2" stroke-linecap="round">
+            <path data-fx-trait d="M52 166 L172 216"/><path data-fx-trait d="M188 216 L328 156"/><path data-fx-trait d="M40 150 L40 60"/>
+          </g>
+          <g class="plan-libelles" font-family="Manrope, sans-serif" font-weight="800" font-size="15" fill="#16163A">
+            <text x="78" y="212">15 pi</text><text x="262" y="206">12 pi</text><text x="6" y="110">10 pi</text>
+          </g>
+          <g class="plan-balles"><circle cx="150" cy="150" r="8" fill="#FFC93C"/><circle cx="176" cy="160" r="8" fill="#FF5A3C"/><circle cx="198" cy="148" r="8" fill="#1E2BB8"/></g>
+        </svg>
+        <p class="chez-chrono"><span class="chez-n" data-compteur="5">5</span> <span>min pour monter la scène après un pré-montage</span></p>
+      </div>
+      <dl class="chez-fiche" data-anime="cascade">
+        <div><dt>Montage</dt><dd>45 à 90 min, ou 5 min après un pré-montage</dd></div>
+        <div><dt>Démontage</dt><dd>40 min ; la scène se vide en 5 min</dd></div>
+        <div><dt>Espace</dt><dd>12 pi de profondeur, 15 pi de largeur, 10 pi de haut</dd></div>
+        <div><dt>Son</dt><dd>Micros-casques fournis ; sonorisation incluse en milieu scolaire</dd></div>
+      </dl>
+      <p class="chez-petit">Votre espace est plus petit ? Dites-le à l&#39;avance dans la soumission.</p>
+    </div>
+  </div>
+</section>
+<section class="temoins fond-blanc" id="ils-l-ont-recu">
+  <div class="conteneur">
+    <div class="section-tete temoins-tete">
+      <h2 class="titre-section" data-anime="lignes">Ils l&#39;ont reçu</h2>
+      <p data-anime>Écoles, CPE, camps de jour, villes, entreprises : quelques-uns des 33 clients cités sur le site.</p>
+      <span class="temoins-quille" data-effet="quille-qui-tourne"><svg class="" viewBox="0 0 40 120" aria-hidden="true" focusable="false"><path d="M20 4c5 0 7 5 7 12 0 9-4 13-4 20 0 8 9 22 9 46 0 18-5 30-12 34-7-4-12-16-12-34 0-24 9-38 9-46 0-7-4-11-4-20 0-7 2-12 7-12z" fill="#fff"/><path d="M13.4 40h13.2M12 46h16" stroke="#FF5A3C" stroke-width="5" stroke-linecap="round"/><circle cx="20" cy="8" r="5" fill="#FF5A3C"/></svg></span>
+    </div>
+    <ul class="citations" data-anime="cascade">
+      <li class="citation citation--0"><blockquote><p>«&nbsp;Les enfants et les animateurs l&#39;ont trouvé drôle, captivant et bien structuré.&nbsp;»</p></blockquote><p class="citation-qui"><strong>L&#39;apprenti et son mentor</strong><br>Laval, juillet 2025</p></li><li class="citation citation--1"><blockquote><p>«&nbsp;Votre spectacle Les 1001 tours de Monsieur Ben a été très apprécié autant des enfants que des adultes.&nbsp;»</p></blockquote><p class="citation-qui"><strong>Carole Berniquez, directrice, CPE Les Jeunes Pousses</strong><br>Waterloo, septembre 2025</p></li><li class="citation citation--2"><blockquote><p>«&nbsp;Les enfants, nos animateurs et nos monitrices ont bien aimé l&#39;expérience.&nbsp;»</p></blockquote><p class="citation-qui"><strong>Stéphanie Michel-Dubois, coordonnatrice de camp de jour</strong><br>Saint-Germain-de-Grantham, juillet 2025</p></li><li class="citation citation--3"><blockquote><p>«&nbsp;La formule est gagnante !&nbsp;»</p></blockquote><p class="citation-qui"><strong>Anne-Marie, directrice, service de garde Marc-Aurel-Fortin</strong><br>Fabreville</p></li>
+    </ul>
+  </div>
+  <div class="ruban-clients" data-effet="ruban-clients">
+    <p class="ruban-titre">Soyez le prochain</p>
+    <div class="ruban" data-ruban data-boucle-css id="ruban-clients" aria-label="Écoles, CPE, camps de jour, villes, entreprises : quelques-uns des 33 clients cités sur le site.">
+      <ul class="ruban-piste"><li>Petit Collège Stanislas · Montréal</li><li>Festival Nominège · Nominingue</li><li>École Jacques-Buteux · La Tuque</li><li>École Guillaume-Vignal · Brossard</li><li>Municipalité de Saint-Guillaume</li><li>Zukari · Sainte-Julie</li><li>École du Val-de-Grâce · Eastman</li><li>Service de garde Clair Matin · Saint-Eustache</li><li>École de la Source · Varennes</li><li>École Lac-des-Fées · Gatineau</li><li>École Saints-Martyrs-Canadiens · Montréal</li><li>Centre commercial Lacolle</li><li>École de l&#39;Ami-Soleil · Sainte-Émilie-de-l&#39;Énergie</li><li>SDG Murielle-Dumont · Montréal</li><li>TCA section locale 62 · Montréal</li><li>Loblaw · Laval</li><li>CPE La Petite Académie · Saint-Jérôme</li><li>Maison de la culture · Rivière-du-Loup</li><li>Gruger · LaSalle</li><li>Complexe Les Ailes · Montréal</li><li>École Saint-Hugues</li><li>Bombardier · Laval</li><li>CH Hubert-Maisonneuve · Rosemère</li><li>École Roger-LaBrèque · Acton Vale</li><li>École Saint-Théodore · Chertsey</li><li>Cégep Marie-Victorin · Montréal</li><li>Marathon de Montréal</li><li>Place Publique · Farnham</li><li>Parc Riverain · Bois-des-Filion</li><li>Parc Phelan · Saint-Colomban</li><li>École Les Prés-Verts · Québec</li><li>École Saint-Benoît · Montréal</li><li>Camping Atlantide · Saint-Calixte</li><li aria-hidden="true">Petit Collège Stanislas · Montréal</li><li aria-hidden="true">Festival Nominège · Nominingue</li><li aria-hidden="true">École Jacques-Buteux · La Tuque</li><li aria-hidden="true">École Guillaume-Vignal · Brossard</li><li aria-hidden="true">Municipalité de Saint-Guillaume</li><li aria-hidden="true">Zukari · Sainte-Julie</li><li aria-hidden="true">École du Val-de-Grâce · Eastman</li><li aria-hidden="true">Service de garde Clair Matin · Saint-Eustache</li><li aria-hidden="true">École de la Source · Varennes</li><li aria-hidden="true">École Lac-des-Fées · Gatineau</li><li aria-hidden="true">École Saints-Martyrs-Canadiens · Montréal</li><li aria-hidden="true">Centre commercial Lacolle</li><li aria-hidden="true">École de l&#39;Ami-Soleil · Sainte-Émilie-de-l&#39;Énergie</li><li aria-hidden="true">SDG Murielle-Dumont · Montréal</li><li aria-hidden="true">TCA section locale 62 · Montréal</li><li aria-hidden="true">Loblaw · Laval</li><li aria-hidden="true">CPE La Petite Académie · Saint-Jérôme</li><li aria-hidden="true">Maison de la culture · Rivière-du-Loup</li><li aria-hidden="true">Gruger · LaSalle</li><li aria-hidden="true">Complexe Les Ailes · Montréal</li><li aria-hidden="true">École Saint-Hugues</li><li aria-hidden="true">Bombardier · Laval</li><li aria-hidden="true">CH Hubert-Maisonneuve · Rosemère</li><li aria-hidden="true">École Roger-LaBrèque · Acton Vale</li><li aria-hidden="true">École Saint-Théodore · Chertsey</li><li aria-hidden="true">Cégep Marie-Victorin · Montréal</li><li aria-hidden="true">Marathon de Montréal</li><li aria-hidden="true">Place Publique · Farnham</li><li aria-hidden="true">Parc Riverain · Bois-des-Filion</li><li aria-hidden="true">Parc Phelan · Saint-Colomban</li><li aria-hidden="true">École Les Prés-Verts · Québec</li><li aria-hidden="true">École Saint-Benoît · Montréal</li><li aria-hidden="true">Camping Atlantide · Saint-Calixte</li></ul>
+    </div>
+    <button type="button" class="ruban-pause" data-pause-pour="ruban-clients" aria-pressed="false">Pause</button>
+  </div>
+</section>
+<section class="agence-accueil" id="agence">
+  <div class="conteneur agence-grille">
+    <div class="agence-texte">
+      <h2 class="titre-section" data-anime="lignes">Quatre familles d&#39;artistes</h2>
+      <p data-anime>Bernard Lebel est aussi agent : il compose l&#39;affiche de votre fête, de votre festival ou de votre événement d&#39;entreprise.</p>
+      <p data-anime><a href="/agence" class="bouton bouton--clair" data-libelle="Agence d&#39;artistes">Voir l&#39;agence</a></p>
+    </div>
+    <ul class="mosaique" data-effet="mosaique-rebond">
+      <li class="tuile tuile--0" style="--i:0">
+        <a href="/agence#amuseurs" data-libelle="Agence d&#39;artistes" class="tuile-lien">
+          <figure class="media tuile-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-amuseurs-1280.webp" srcset="/assets/images/tuile-amuseurs-480.webp 480w, /assets/images/tuile-amuseurs-640.webp 640w, /assets/images/tuile-amuseurs-1280.webp 1280w" sizes="(max-width: 760px) 45vw, 22vw" alt="Un clown ballouniste et son chien en ballon bleu" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="tuile-nom">Amuseurs publics</span>
+        </a>
+      </li><li class="tuile tuile--1" style="--i:1">
+        <a href="/agence#cirque" data-libelle="Agence d&#39;artistes" class="tuile-lien">
+          <figure class="media tuile-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-cirque-1280.webp" srcset="/assets/images/tuile-cirque-480.webp 480w, /assets/images/tuile-cirque-640.webp 640w, /assets/images/tuile-cirque-1280.webp 1280w" sizes="(max-width: 760px) 45vw, 22vw" alt="Une acrobate aux tissus aériens rouges" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="tuile-nom">Artistes de cirque</span>
+        </a>
+      </li><li class="tuile tuile--2" style="--i:2">
+        <a href="/agence#musiciens" data-libelle="Agence d&#39;artistes" class="tuile-lien">
+          <figure class="media tuile-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-musiciens-1280.webp" srcset="/assets/images/tuile-musiciens-480.webp 480w, /assets/images/tuile-musiciens-640.webp 640w, /assets/images/tuile-musiciens-1280.webp 1280w" sizes="(max-width: 760px) 45vw, 22vw" alt="Quatre musiciens dixie en canotier, au bord de l&#39;eau" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="tuile-nom">Musiciens de rue</span>
+        </a>
+      </li><li class="tuile tuile--3" style="--i:3">
+        <a href="/agence#ambulante" data-libelle="Agence d&#39;artistes" class="tuile-lien">
+          <figure class="media tuile-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-ambulante-1280.webp" srcset="/assets/images/tuile-ambulante-480.webp 480w, /assets/images/tuile-ambulante-640.webp 640w, /assets/images/tuile-ambulante-1280.webp 1280w" sizes="(max-width: 760px) 45vw, 22vw" alt="Une statue vivante tout en blanc, assise" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="tuile-nom">Animation ambulante et personnages</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="appel" id="soumission">
+  <div class="conteneur appel-grille">
+    <div class="appel-chapeau" data-effet="chapeau-bouton">
+      <svg class="chapeau" viewBox="0 0 320 240" aria-hidden="true" focusable="false"><ellipse cx="160" cy="226" rx="120" ry="12" fill="#0d0d24"/><path d="M62 44 C62 170 102 222 160 222 S258 170 258 44 Z" fill="#E8341C"/><path d="M62 44 H258 V76 H62 Z" fill="#2a2420"/><ellipse cx="160" cy="42" rx="150" ry="24" fill="#2a2420"/><ellipse cx="160" cy="42" rx="96" ry="13" fill="#0d0d24"/></svg>
+      <div class="chapeau-sortie">
+        <a class="bouton bouton--grand" href="/soumission" data-libelle="Soumission" data-soumission-lien data-survol="magnetique">Demander une soumission</a>
+      </div>
+    </div>
+    <div class="appel-texte">
+      <h2 class="titre-geant titre-geant--appel" data-anime="lignes">Prêt à créer des moments inoubliables ?</h2>
+      <p data-anime>Dites-nous qui vous recevez, quand et où : Bernard vous répond rapidement.</p>
+      <p class="appel-tel" data-anime>ou appelez le <a href="tel:+15149376702">514 937-6702</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><strong>Bernard Lebel</strong></p>
+      <p>Spectacles de cirque, ateliers et artistes pour les écoles, les CPE, les camps de jour, les villes, les festivals, les aînés et les entreprises.</p>
+    </div>
+    <div>
+      <p><strong>Partout au Québec</strong></p>
+      <p><a href="tel:+15149376702">514 937-6702</a><br><a href="mailto:info@bernardlebel.ca">info@bernardlebel.ca</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission">Soumission</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Bernard</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/bernard.lebel.58" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@bernardlebel9907" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Bernard Lebel</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+15149376702">Appeler</a>
+  <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Soumission</a>
+</div>
+</body>
+</html>

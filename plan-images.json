@@ -1,0 +1,445 @@
+[
+ {
+  "source": "recu/grok/spectacles-ouverture.jpg",
+  "source_mobile": "recu/grok/spectacles-ouverture-mobile.jpg",
+  "nom": "grok/spectacles-ouverture",
+  "role": "ouverture",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Spectacles",
+  "emplacement": "ouverture de la page Spectacles",
+  "priorite": "Indispensable",
+  "alt": "Une vieille valise de cuir ouverte sur une petite scène, des quilles de jonglerie qui en dépassent, un chapeau melon posé dessus",
+  "consigne_scene": "A small empty stage with a deep cobalt blue velvet curtain behind, a single soft warm spotlight from above on an old brown leather suitcase standing open on the wooden boards, three white and red juggling clubs sticking out of it, a black bowler hat resting on its lid, a few colourful juggling balls on the floor, nobody, no people",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/ateliers-ouverture.jpg",
+  "source_mobile": "recu/grok/ateliers-ouverture-mobile.jpg",
+  "nom": "grok/ateliers-ouverture",
+  "role": "ouverture",
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Ateliers",
+  "emplacement": "bandeau d'ouverture de la page Ateliers",
+  "priorite": "Indispensable",
+  "alt": "Le matériel d'un atelier de cirque posé sur des tapis bleus : foulards, balles, anneaux, quilles, diabolo et assiettes chinoises",
+  "consigne_scene": "Top-down flat lay of circus workshop gear neatly arranged on cobalt blue gym mats: silk juggling scarves in yellow, red and white, juggling balls, flat juggling rings, juggling clubs, a red diabolo with its two hand sticks and string, spinning plates with their sticks, two small hula hoops, generous empty mat space, no people, no hands",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/accueil-chez-vous.jpg",
+  "source_mobile": "recu/grok/accueil-chez-vous-mobile.jpg",
+  "nom": "grok/accueil-chez-vous",
+  "role": "section-fond",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "emplacement": "section « Chez vous » de l'accueil (le spectacle s'installe dans votre salle)",
+  "priorite": "Indispensable",
+  "alt": "Une salle polyvalente vide au plancher de bois, avec quelques accessoires de cirque posés au sol, prête pour un spectacle",
+  "consigne_scene": "An empty generic school multipurpose room with a pale wooden floor and tall windows, soft daylight, a few circus props laid out in the middle of the floor ready for a show: a small open leather suitcase, three juggling clubs, a diabolo, two spinning plates, a short stack of rings, wide empty space around, nobody, no people, no signs on the walls",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/soumission-fond.jpg",
+  "nom": "grok/soumission-fond",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "Soumission",
+  "emplacement": "colonne illustrée de la page Soumission",
+  "priorite": "Conseillée",
+  "alt": "Un chapeau melon, des lunettes rondes et un nœud papillon rouge posés sur un fond bleu",
+  "consigne_scene": "Still life on a flat cobalt blue paper backdrop: a black bowler hat, a pair of round tortoiseshell glasses and a bright red bow tie arranged loosely, two juggling balls beside them, soft daylight from the left, a clean modern studio photograph, no people, no hands",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "tête de la page 404",
+  "priorite": "Conseillée",
+  "alt": "Une quille de jonglerie seule sur une scène vide, les balles qui roulent au loin",
+  "consigne_scene": "A single white juggling club lying alone on the wooden boards of an empty small stage, in a soft pool of warm light, three colourful juggling balls rolling away out of focus towards the right edge, deep cobalt blue curtain in the background, nobody, no people",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ben-costume-propre.png",
+  "nom": "ben-jongleur",
+  "role": "galerie",
+  "alt": "Bernard Lebel en Monsieur Ben : chapeau melon rouge, lunettes rondes, veston blanc, la main levée",
+  "beaute": 5,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ],
+  "largeurs": [
+   640,
+   960,
+   1280
+  ]
+ },
+ {
+  "source": "recu/bernard-lebel-artiste-amuseur.png",
+  "nom": "metier-spectacles",
+  "role": "carte-service",
+  "alt": "Monsieur Ben en scène devant un mur de briques, une valise et deux balles jaunes",
+  "beaute": 5,
+  "ratio": "4:5",
+  "cadrage": [
+   38,
+   40
+  ]
+ },
+ {
+  "source": "recu/maxresdefault-3.jpg",
+  "nom": "metier-ateliers",
+  "role": "carte-service",
+  "alt": "Des enfants font tourner des assiettes chinoises dans un gymnase",
+  "beaute": 3,
+  "ratio": "4:5",
+  "cadrage": [
+   62,
+   45
+  ]
+ },
+ {
+  "source": "recu/deux-echassiers-deguises-se.jpg",
+  "nom": "metier-agence",
+  "role": "carte-service",
+  "alt": "Deux échassiers costumés lors d'une fête en plein air",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   35
+  ]
+ },
+ {
+  "source": "recu/bernard-tenant-trois-quilles.png",
+  "nom": "ben-quilles",
+  "role": "galerie",
+  "alt": "Bernard Lebel en veston blanc, trois quilles en l'air au-dessus de sa tête",
+  "beaute": 5,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/clown-ballon-bleu-forme.jpg",
+  "nom": "tuile-amuseurs",
+  "role": "vignette",
+  "alt": "Un clown ballouniste et son chien en ballon bleu",
+  "beaute": 4,
+  "ratio": "1:1",
+  "cadrage": [
+   60,
+   45
+  ]
+ },
+ {
+  "source": "recu/artiste-cirque-rubans-rideau.jpg",
+  "nom": "tuile-cirque",
+  "role": "vignette",
+  "alt": "Une acrobate aux tissus aériens rouges",
+  "beaute": 5,
+  "ratio": "1:1",
+  "cadrage": [
+   45,
+   45
+  ]
+ },
+ {
+  "source": "recu/quates-musiciens-exterieur-levant.jpg",
+  "nom": "tuile-musiciens",
+  "role": "vignette",
+  "alt": "Quatre musiciens dixie en canotier, au bord de l'eau",
+  "beaute": 4,
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/homme-deguise-statue-marbre.jpg",
+  "nom": "tuile-ambulante",
+  "role": "vignette",
+  "alt": "Une statue vivante tout en blanc, assise",
+  "beaute": 4,
+  "ratio": "1:1",
+  "cadrage": [
+   58,
+   40
+  ]
+ },
+ {
+  "source": "recu/bernard-lebel-artiste-amuseur.png",
+  "nom": "spec-valises",
+  "role": "carte-service",
+  "alt": "Monsieur Ben ouvre sa valise devant un mur de briques",
+  "beaute": 5,
+  "ratio": "4:3",
+  "cadrage": [
+   30,
+   40
+  ]
+ },
+ {
+  "source": "recu/apprenti-mentor-spectacle.png",
+  "nom": "spec-apprenti",
+  "role": "carte-service",
+  "alt": "Le mentor et son apprenti, ébahis, dans le décor coloré du spectacle",
+  "beaute": 4,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/deux-jongleurs-devant-scene.png",
+  "nom": "spec-cousins",
+  "role": "carte-service",
+  "alt": "Les Cousins sur leurs monocycles, des quilles rouges dans les mains",
+  "beaute": 4,
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   55
+  ]
+ },
+ {
+  "source": "recu/mario-bernard-devant-fond.jpg",
+  "nom": "spec-mario",
+  "role": "carte-service",
+  "alt": "Mario tient un canard blanc, Bernard tient ses quilles",
+  "beaute": 4,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/bernard-lebel-devant-micro.jpg",
+  "nom": "spec-visite",
+  "role": "carte-service",
+  "alt": "Bernard Lebel au micro devant des accessoires de cirque",
+  "beaute": 4,
+  "ratio": "4:3",
+  "cadrage": [
+   55,
+   35
+  ]
+ },
+ {
+  "source": "recu/ben-costume-propre.png",
+  "nom": "spec-mille",
+  "role": "carte-service",
+  "alt": "Monsieur Ben, chapeau melon rouge et lunettes rondes, la main levée",
+  "beaute": 5,
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   40
+  ]
+ },
+ {
+  "source": "recu/maxresdefault-2.jpg",
+  "nom": "atelier-assiettes",
+  "role": "carte-service",
+  "alt": "Des enfants en équilibre font tourner des assiettes chinoises",
+  "beaute": 3,
+  "ratio": "3:2",
+  "cadrage": [
+   55,
+   45
+  ]
+ },
+ {
+  "source": "recu/enfant-jouant-balles-lancant.jpg",
+  "nom": "atelier-lancer",
+  "role": "carte-service",
+  "alt": "Un enfant lance une balle dans un jeu d'adresse",
+  "beaute": 3,
+  "ratio": "3:2",
+  "cadrage": [
+   40,
+   50
+  ]
+ },
+ {
+  "source": "recu/deux-jongleur-s-echangent.jpg",
+  "nom": "atelier-echange",
+  "role": "carte-service",
+  "alt": "Deux jongleurs s'échangent des balles",
+  "beaute": 4,
+  "ratio": "3:2",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/maxresdefault.jpg",
+  "nom": "atelier-gymnase",
+  "role": "carte-service",
+  "alt": "Un atelier de cirque dans un grand gymnase",
+  "beaute": 3,
+  "ratio": "3:2",
+  "cadrage": [
+   50,
+   55
+  ]
+ },
+ {
+  "source": "recu/homme-monocycle-tenant-trois.jpg",
+  "nom": "ag-monocycle",
+  "role": "vignette",
+  "alt": "Un monocycliste jongle sur un sentier",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   35
+  ]
+ },
+ {
+  "source": "recu/magicien-vetu-habit-mauve.jpg",
+  "nom": "ag-magicien",
+  "role": "vignette",
+  "alt": "Un magicien en habit mauve et chapeau haut-de-forme",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   70,
+   40
+  ]
+ },
+ {
+  "source": "recu/jongleuse-affichant-sourire.png",
+  "nom": "ag-jongleuse",
+  "role": "vignette",
+  "alt": "Une jongleuse costumée sur fond noir",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/artiste-cirque-cerceau-aerien.jpg",
+  "nom": "ag-cerceau",
+  "role": "vignette",
+  "alt": "Une artiste au cerceau aérien sous le ciel",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   50
+  ]
+ },
+ {
+  "source": "recu/cracheur-feu-torche.jpg",
+  "nom": "ag-feu",
+  "role": "vignette",
+  "alt": "Un cracheur de feu en plein air",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   45
+  ]
+ },
+ {
+  "source": "recu/artistes-deguises-fees-lumineuses.jpg",
+  "nom": "ag-fees",
+  "role": "vignette",
+  "alt": "Deux fées aux ailes lumineuses dans la nuit",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/trois-musiciens-rues-jouant.jpg",
+  "nom": "ag-fanfare",
+  "role": "vignette",
+  "alt": "Une fanfare de rue en uniformes bleus",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   45
+  ]
+ },
+ {
+  "source": "recu/homme-portant-habit-souriant.png",
+  "nom": "ag-orgue",
+  "role": "vignette",
+  "alt": "Un joueur d'orgue de barbarie en chapeau",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/deux-mimes-regardant-camera.jpg",
+  "nom": "ag-mimes",
+  "role": "vignette",
+  "alt": "Deux mimes en marinière",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/deux-serveurs-renversant-verres.jpg",
+  "nom": "ag-serveurs",
+  "role": "vignette",
+  "alt": "Deux serveurs gaffeurs renversent leurs verres",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/personnage-costume-lumineux-multicolore.jpg",
+  "nom": "ag-robot",
+  "role": "vignette",
+  "alt": "Un personnage au costume lumineux multicolore",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/femme-tenant-boule-crystal.jpg",
+  "nom": "ag-voyante",
+  "role": "vignette",
+  "alt": "Une diseuse de bonne aventure et sa boule de cristal",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   40
+  ]
+ }
+]

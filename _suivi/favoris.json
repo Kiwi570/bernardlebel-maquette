@@ -1,0 +1,494 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "spectacle"
+ ],
+ "metier": "jongleur magicien cirque",
+ "besoin": [],
+ "ton": [
+  "ludique"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "bernardlebel-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "les-plus-hautes-eaux-maquette",
+   "client": "compagnie de théâtre gestuel et clown pour tous publics, tournée dans le Grand Ouest",
+   "metier": "compagnie de théâtre",
+   "pourquoi": "Compagnie de théâtre : nuit bleue, photos bichromes qui reprennent couleur sous une nappe d'eau WebGL, échelle de crue.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app",
+   "moment": {
+    "nom": "La montée des eaux",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "defilement-et-main",
+    "voit": "Le visiteur fait monter une nappe d'eau sur une photo de scène en deux tons : l'eau lui rend ses couleurs, et un clic fait des ronds.",
+    "comprend": "Il comprend le nom de la compagnie, tiré de la crue de 1910 (8,62 m).",
+    "ensuite": "Il peut ensuite voir la prochaine représentation, affichée en carte.",
+    "mecanique": "nappe d'eau WebGL (OGL) avec caustiques, liée au défilement, repli CSS ; module revelation-a-l-encre",
+    "images": [
+     "moments/les-plus-hautes-eaux-maquette/haut-1.jpg",
+     "moments/les-plus-hautes-eaux-maquette/haut-2.jpg"
+    ],
+    "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+    "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/haut",
+     "note_section": 5,
+     "titre": "Héros sous la montée des eaux",
+     "capture": "medias/les-plus-hautes-eaux-maquette/haut-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/les-plus-hautes-eaux-maquette/haut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/les-plus-hautes-eaux-maquette/haut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "laure-polin-maquette",
+   "client": "sculptrice (ardoise taillée, bronze, pneu recyclé), atelier à Bagnolet, vente d'œuvres",
+   "metier": "sculptrice",
+   "pourquoi": "Sculptrice : sombre et minimal, œuvres en grand, Cormorant Garamond.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://laure-polin-maquette.vercel.app",
+   "moment": {
+    "nom": "L'œuvre qui se rassemble",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit chaque sculpture se rassembler depuis un nuage de poussière d'ardoise, sur un mur dont le relief suit son pointeur.",
+    "comprend": "Il comprend que la matière est le sujet de la sculptrice, avant de lire un mot.",
+    "ensuite": "Il peut ensuite ouvrir l'œuvre affichée depuis son cartel.",
+    "mecanique": "particules WebGL (OGL) qui se rassemblent en image puis laissent la vraie photo, mur d'ardoise en lumière rasante",
+    "images": [
+     "moments/laure-polin-maquette/hero-1.jpg",
+     "moments/laure-polin-maquette/hero-2.jpg"
+    ],
+    "fiche": "sections/laure-polin-maquette/hero.json",
+    "video": "medias/laure-polin-maquette/hero-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/hero",
+     "note_section": 5,
+     "titre": "Œuvres recomposées en poussière d'ardoise",
+     "capture": "medias/laure-polin-maquette/hero-p1440.jpg",
+     "video": "medias/laure-polin-maquette/hero-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/hero.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "bvcomm-maquette",
+   "client": "fournisseur de téléphonie IP, internet d'affaires et câblage pour les entreprises au Québec, site bilingue",
+   "metier": "opérateur télécom pour entreprises",
+   "pourquoi": "Télécom pour entreprises : net et contrasté, un seul fil de cuivre rouge relie tout, faisceau de fibres WebGL, comparateur.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 84,
+   "en_ligne": "https://bvcomm-maquette.vercel.app",
+   "moment": {
+    "nom": "Une seule facture. Combien ?",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur coche ses services et son nombre d'utilisateurs : la facture unique se calcule sous ses yeux.",
+    "comprend": "Il comprend ce que coûterait un seul fournisseur pour la téléphonie, l'internet, le câblage et les lignes.",
+    "ensuite": "Il peut ensuite demander son évaluation gratuite.",
+    "mecanique": "estimateur à cases et curseur, total en direct, sans scène ; un fil de cuivre rouge relie les sections",
+    "images": [
+     "moments/bvcomm-maquette/estimateur-1.jpg",
+     "moments/bvcomm-maquette/estimateur-2.jpg"
+    ],
+    "fiche": "sections/bvcomm-maquette/estimateur.json",
+    "video": "medias/bvcomm-maquette/estimateur-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "bvcomm-maquette/debut",
+     "note_section": 5,
+     "titre": "Un fournisseur.Une facture.Une équipe.",
+     "capture": "medias/bvcomm-maquette/debut-p1440.jpg",
+     "video": "medias/bvcomm-maquette/debut-p720.mp4",
+     "fiche": "sections/bvcomm-maquette/debut.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "bvcomm-maquette/un-seul-fournisseur",
+     "note_section": 5,
+     "titre": "Plus personne ne se renvoie la balle.",
+     "capture": "medias/bvcomm-maquette/un-seul-fournisseur-p1440.jpg",
+     "video": "medias/bvcomm-maquette/un-seul-fournisseur-p720.mp4",
+     "fiche": "sections/bvcomm-maquette/un-seul-fournisseur.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app"
+    },
+    {
+     "page": "en/evaluation",
+     "role": "ouverture",
+     "id": "bvcomm-maquette/en-evaluation-debut",
+     "note_section": 3,
+     "titre": "Free technical assessment.",
+     "capture": "medias/bvcomm-maquette/en-evaluation-debut-p1440.jpg",
+     "video": null,
+     "fiche": "sections/bvcomm-maquette/en-evaluation-debut.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app/en/evaluation"
+    },
+    {
+     "page": "en/telephonie",
+     "role": "manifeste",
+     "id": "bvcomm-maquette/en-telephonie-voip",
+     "note_section": 3,
+     "titre": "What is VoIP?",
+     "capture": "medias/bvcomm-maquette/en-telephonie-voip-p1440.jpg",
+     "video": null,
+     "fiche": "sections/bvcomm-maquette/en-telephonie-voip.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app/en/telephonie"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "bvcomm-maquette/debut",
+     "note_section": 5,
+     "titre": "Un fournisseur.Une facture.Une équipe.",
+     "capture": "medias/bvcomm-maquette/debut-p1440.jpg",
+     "video": "medias/bvcomm-maquette/debut-p720.mp4",
+     "fiche": "sections/bvcomm-maquette/debut.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/bvcomm-maquette/estimateur-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/bvcomm-maquette/estimateur-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "en/evaluation",
+     "role": "ouverture",
+     "id": "bvcomm-maquette/en-evaluation-debut",
+     "note_section": 3,
+     "titre": "Free technical assessment.",
+     "capture": "medias/bvcomm-maquette/en-evaluation-debut-p1440.jpg",
+     "video": null,
+     "fiche": "sections/bvcomm-maquette/en-evaluation-debut.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app/en/evaluation"
+    },
+    {
+     "page": "en/telephonie",
+     "role": "manifeste",
+     "id": "bvcomm-maquette/en-telephonie-voip",
+     "note_section": 3,
+     "titre": "What is VoIP?",
+     "capture": "medias/bvcomm-maquette/en-telephonie-voip-p1440.jpg",
+     "video": null,
+     "fiche": "sections/bvcomm-maquette/en-telephonie-voip.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app/en/telephonie"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "vizrok-maquette",
+   "client": "boutique de vêtements de sport, accessoires et nutrition d'une marque fabriquée à la demande",
+   "metier": "vêtements de sport",
+   "pourquoi": "Vêtements de sport : noir et vert néon, capitales, produits sur fond noir.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 86,
+   "en_ligne": "https://vizrok-maquette.vercel.app",
+   "moment": {
+    "nom": "Quatre disques, dix-huit pièces",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur charge la barre de musculation en défilant : chacun des quatre disques de fonte ouvre une collection.",
+    "comprend": "Il comprend le catalogue d'un coup d'œil : quatre collections, dix-huit pièces.",
+    "ensuite": "Il peut ensuite ouvrir une pièce et l'ajouter au panier.",
+    "mecanique": "section épinglée, disques qui glissent sur la barre, panneau de la collection qui change",
+    "images": [
+     "moments/vizrok-maquette/collections-1.jpg",
+     "moments/vizrok-maquette/collections-2.jpg"
+    ],
+    "fiche": "sections/vizrok-maquette/collections.json",
+    "video": "medias/vizrok-maquette/collections-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "vizrok-maquette/debut",
+     "note_section": 5,
+     "titre": "Built to Perform.",
+     "capture": "medias/vizrok-maquette/debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "vizrok-maquette/collections",
+     "note_section": 5,
+     "titre": "Quatre disques, dix-huit pièces.",
+     "capture": "medias/vizrok-maquette/collections-p1440.jpg",
+     "video": "medias/vizrok-maquette/collections-p720.mp4",
+     "fiche": "sections/vizrok-maquette/collections.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "page": "boutique",
+     "role": "ouverture",
+     "id": "vizrok-maquette/boutique-debut",
+     "note_section": 4,
+     "titre": "Boutique",
+     "capture": "medias/vizrok-maquette/boutique-debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/boutique-debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/boutique-debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/boutique"
+    },
+    {
+     "page": "nutrition",
+     "role": "produits",
+     "id": "vizrok-maquette/nutrition-gamme",
+     "note_section": 5,
+     "titre": "Cinq produits, un shaker.",
+     "capture": "medias/vizrok-maquette/nutrition-gamme-p1440.jpg",
+     "video": "medias/vizrok-maquette/nutrition-gamme-p720.mp4",
+     "fiche": "sections/vizrok-maquette/nutrition-gamme.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/nutrition"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "vizrok-maquette/debut",
+     "note_section": 5,
+     "titre": "Built to Perform.",
+     "capture": "medias/vizrok-maquette/debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/vizrok-maquette/collections-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/vizrok-maquette/collections-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "boutique",
+     "role": "ouverture",
+     "id": "vizrok-maquette/boutique-debut",
+     "note_section": 4,
+     "titre": "Boutique",
+     "capture": "medias/vizrok-maquette/boutique-debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/boutique-debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/boutique-debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/boutique"
+    },
+    {
+     "page": "nutrition",
+     "role": "produits",
+     "id": "vizrok-maquette/nutrition-gamme",
+     "note_section": 5,
+     "titre": "Cinq produits, un shaker.",
+     "capture": "medias/vizrok-maquette/nutrition-gamme-p1440.jpg",
+     "video": "medias/vizrok-maquette/nutrition-gamme-p720.mp4",
+     "fiche": "sections/vizrok-maquette/nutrition-gamme.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/nutrition"
+    }
+   ]
+  }
+ ]
+}

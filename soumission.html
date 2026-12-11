@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Demander une soumission · Bernard Lebel</title>
+<meta name="description" content="Décrivez votre public et votre événement : spectacle, atelier ou artistes. Téléphone 514 937-6702.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bernardlebel-maquette.vercel.app/soumission">
+<style>:root{--fond:#1E2BB8;--texte:#FFFFFF;--voile-fond:#16163A;--ouverture-fond:#1E2BB8;--menu-fond:#1E2BB8}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Anybody';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Anybody secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E2BB8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bernard Lebel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Demander une soumission · Bernard Lebel">
+<meta property="og:description" content="Décrivez votre public et votre événement : spectacle, atelier ou artistes. Téléphone 514 937-6702.">
+<meta property="og:url" content="https://bernardlebel-maquette.vercel.app/soumission">
+<meta property="og:image" content="https://bernardlebel-maquette.vercel.app/assets/partage/soumission-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chapeau melon, lunettes rondes et nœud papillon rouge sur fond bleu">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Bernard Lebel","alternateName":"Monsieur Ben","url":"https://bernardlebel-maquette.vercel.app/","telephone":"+1-514-937-6702","email":"info@bernardlebel.ca","areaServed":"Québec","description":"Jongleur, magicien, agent d'artistes et concepteur d'ateliers de cirque au Québec : spectacles pour écoles, CPE, camps de jour, municipalités, festivals, aînés et entreprises.","sameAs":["https://www.facebook.com/bernard.lebel.58","https://www.youtube.com/@bernardlebel9907"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Soumission</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-jongle"><span class="ob ob1"></span><span class="ob ob2"></span><span class="ouverture-balle" data-ouverture-objet></span></div>
+  <p class="ouverture-nom">Bernard Lebel</p>
+  <p class="ouverture-ligne">Jongleur · magicien · agent d&#39;artistes</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Bernard Lebel" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom">Bernard Lebel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission" aria-current="page">Soumission</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles">Spectacles</a></li><li style="--i:2"><a href="/ateliers" class="menu-lien" data-libelle="Ateliers">Ateliers</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li style="--i:4"><a href="/soumission" class="menu-lien" data-libelle="Soumission" aria-current="page">Soumission</a></li></ul>
+  <p><a class="bouton" href="tel:+15149376702">Appeler 514 937-6702</a></p>
+  <p class="menu-region">Partout au Québec</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-soumission" id="debut">
+  <div class="conteneur">
+    <div>
+      <h1 class="ouv-titre" data-iris-centre><span class="tl" data-effet="lettres-qui-s-etirent">Votre</span> <span class="tl tl--jaune" data-effet="lettres-qui-s-etirent">soumission</span></h1>
+      <p class="ouv-texte">Quatre étapes, deux minutes. Bernard vous répond rapidement.</p>
+      <p class="ouv-actions"><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>Commencer</a><span class="ouv-info" data-info-cle>Ou appelez le 514 937-6702</span></p>
+    </div>
+    <figure class="media ouv-media" data-grok data-prioritaire data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/soumission-fond-1168.webp" srcset="/assets/images/grok/soumission-fond-480.webp 480w, /assets/images/grok/soumission-fond-640.webp 640w, /assets/images/grok/soumission-fond-1168.webp 1168w" sizes="340px" alt="Chapeau melon, lunettes rondes et nœud papillon rouge sur fond bleu" width="1168" height="1460" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="formulaire-zone" id="formulaire">
+  <div class="conteneur form-grille">
+    <div class="etapes-form" data-effet="balles-des-etapes">
+      <ol class="etapes-balles" aria-hidden="true"><li style="--c:#FFC93C"></li><li style="--c:#FF5A3C"></li><li style="--c:#1E2BB8"></li><li style="--c:#7FD8FF"></li></ol>
+      <p class="etape-num">Étape <span data-etape-num>1</span> sur 4</p>
+      <form data-formulaire data-etapes class="formulaire" action="#" novalidate>
+        <fieldset class="etape is-active">
+          <legend class="etape-titre">Vous êtes</legend>
+          <ul class="choix-public"><li><label><input type="radio" name="public" value="ecole" required> École</label></li><li><label><input type="radio" name="public" value="cpe"> CPE</label></li><li><label><input type="radio" name="public" value="camp"> Camp de jour</label></li><li><label><input type="radio" name="public" value="ville"> Ville ou festival</label></li><li><label><input type="radio" name="public" value="aines"> Aînés</label></li><li><label><input type="radio" name="public" value="entreprise"> Entreprise</label></li></ul>
+        </fieldset>
+        <fieldset class="etape">
+          <legend class="etape-titre">Ce qui vous intéresse</legend>
+          <ul class="choix-type">
+            <li><label><input type="radio" name="type" value="spectacle" required> Un spectacle</label></li>
+            <li><label><input type="radio" name="type" value="atelier"> Un atelier</label></li>
+            <li><label><input type="radio" name="type" value="artistes"> Des artistes</label></li>
+            <li><label><input type="radio" name="type" value="conseil"> Je ne sais pas encore</label></li>
+          </ul>
+          <div class="champ"><label for="f-choix">Précisez (facultatif)</label>
+            <select id="f-choix" name="choix"><option value="">À voir avec Bernard</option><option value="M. Ben sort ses valises">M. Ben sort ses valises</option><option value="L&#39;apprenti et son mentor !">L&#39;apprenti et son mentor !</option><option value="Les Cousins">Les Cousins</option><option value="Mario, Mario, Bernard, Bernard">Mario, Mario, Bernard, Bernard</option><option value="M. Zébulon et Philémon">M. Zébulon et Philémon</option><option value="Les 1001 tours de Monsieur Ben">Les 1001 tours de Monsieur Ben</option><option value="Monsieur Ben en visite">Monsieur Ben en visite</option><option value="L&#39;apprenti et son mentor, version Noël !">L&#39;apprenti et son mentor, version Noël !</option><option value="Cousin Cousin, Fêtons Noël !">Cousin Cousin, Fêtons Noël !</option><option value="Fêtons Noël avec Monsieur Ben">Fêtons Noël avec Monsieur Ben</option><option value="Didactique sur mesure">Didactique sur mesure</option><option value="Culture-Éducation">Culture-Éducation</option><option value="On bouge par la jonglerie">On bouge par la jonglerie</option><option value="Clown Action">Clown Action</option><option value="CirqueXpérience">CirqueXpérience</option><option value="Atelier sur mesure">Atelier sur mesure</option><option value="Place au cirque">Place au cirque</option><option value="Drôlement Clown">Drôlement Clown</option><option value="Parfaitement Magie">Parfaitement Magie</option><option value="Viens essayer le cirque">Viens essayer le cirque</option><option value="Team building">Team building</option><option value="Coaching et accompagnement">Coaching et accompagnement</option></select></div>
+        </fieldset>
+        <fieldset class="etape">
+          <legend class="etape-titre">Quand et où</legend>
+          <div class="form-deux">
+            <div class="champ"><label for="f-date">Date souhaitée</label><input id="f-date" name="date" type="date" required></div>
+            <div class="champ"><label for="f-ville">Ville</label><input id="f-ville" name="ville" autocomplete="address-level2" required></div>
+            <div class="champ"><label for="f-nombre">Nombre de participants</label><input id="f-nombre" name="nombre" type="number" min="1" inputmode="numeric"></div>
+            <div class="champ"><label for="f-age">Âge du public</label><input id="f-age" name="age"></div>
+          </div>
+          <div class="champ"><label for="f-lieu">Lieu</label><select id="f-lieu" name="lieu"><option value="interieur">À l&#39;intérieur</option><option value="exterieur">À l&#39;extérieur</option></select></div>
+        </fieldset>
+        <fieldset class="etape">
+          <legend class="etape-titre">Vos coordonnées</legend>
+          <div class="form-deux">
+            <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+            <div class="champ"><label for="f-org">Organisme</label><input id="f-org" name="organisme" autocomplete="organization"></div>
+            <div class="champ"><label for="f-email">Courriel</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="champ"><label for="f-message">Un mot de plus</label><textarea id="f-message" name="message" rows="4"></textarea></div>
+          <p class="mention-donnees">Vos coordonnées servent seulement à répondre à votre demande (Loi 25). <a href="#pied">Politique de confidentialité : à compléter</a>.</p>
+        </fieldset>
+        <p class="form-boutons">
+          <button type="button" class="bouton bouton--contour" data-precedent hidden>Précédent</button>
+          <button type="button" class="bouton" data-suivant>Continuer</button>
+          <button type="submit" class="bouton" hidden>Envoyer la demande</button>
+        </p>
+        <p data-message-envoi role="status" tabindex="-1" hidden></p>
+      </form>
+    </div>
+    <aside class="recap-col" data-anime>
+      <div class="recap">
+        <h2>Votre demande</h2>
+        <dl>
+          <div><dt>Vous êtes</dt><dd data-recap="public" data-vide="À remplir">À remplir</dd></div>
+          <div><dt>Vous cherchez</dt><dd data-recap="type" data-vide="À remplir">À remplir</dd></div>
+          <div><dt>Précisez (facultatif)</dt><dd data-recap="choix" data-vide="À voir avec Bernard">À voir avec Bernard</dd></div>
+          <div><dt>Date souhaitée</dt><dd data-recap="date" data-vide="À remplir">À remplir</dd></div>
+          <div><dt>Ville</dt><dd data-recap="ville" data-vide="À remplir">À remplir</dd></div>
+        </dl>
+      </div>
+      <div class="contact-carte">
+        <h2 class="etape-titre">Plutôt de vive voix ?</h2>
+        <p>Partout au Québec. Téléphone et courriel, réponse rapide.</p>
+        <p><a href="tel:+15149376702">514 937-6702</a><br><a href="mailto:info@bernardlebel.ca">info@bernardlebel.ca</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><strong>Bernard Lebel</strong></p>
+      <p>Spectacles de cirque, ateliers et artistes pour les écoles, les CPE, les camps de jour, les villes, les festivals, les aînés et les entreprises.</p>
+    </div>
+    <div>
+      <p><strong>Partout au Québec</strong></p>
+      <p><a href="tel:+15149376702">514 937-6702</a><br><a href="mailto:info@bernardlebel.ca">info@bernardlebel.ca</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission" aria-current="page">Soumission</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Bernard</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/bernard.lebel.58" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@bernardlebel9907" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Bernard Lebel</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+15149376702">Appeler</a>
+  <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Soumission</a>
+</div>
+</body>
+</html>

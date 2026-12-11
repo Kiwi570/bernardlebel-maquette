@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agence d&#39;artistes · Bernard Lebel</title>
+<meta name="description" content="Amuseurs publics, artistes de cirque, musiciens de rue et animation ambulante pour vos événements, partout au Québec.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bernardlebel-maquette.vercel.app/agence">
+<style>:root{--fond:#1E2BB8;--texte:#FFFFFF;--voile-fond:#16163A;--ouverture-fond:#1E2BB8;--menu-fond:#1E2BB8}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Anybody';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Anybody secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E2BB8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bernard Lebel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Agence d&#39;artistes · Bernard Lebel">
+<meta property="og:description" content="Amuseurs publics, artistes de cirque, musiciens de rue et animation ambulante pour vos événements, partout au Québec.">
+<meta property="og:url" content="https://bernardlebel-maquette.vercel.app/agence">
+<meta property="og:image" content="https://bernardlebel-maquette.vercel.app/assets/partage/agence-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deux échassiers costumés lors d&#39;une fête en plein air">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Bernard Lebel","alternateName":"Monsieur Ben","url":"https://bernardlebel-maquette.vercel.app/","telephone":"+1-514-937-6702","email":"info@bernardlebel.ca","areaServed":"Québec","description":"Jongleur, magicien, agent d'artistes et concepteur d'ateliers de cirque au Québec : spectacles pour écoles, CPE, camps de jour, municipalités, festivals, aînés et entreprises.","sameAs":["https://www.facebook.com/bernard.lebel.58","https://www.youtube.com/@bernardlebel9907"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Agence d&#39;artistes</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-jongle"><span class="ob ob1"></span><span class="ob ob2"></span><span class="ouverture-balle" data-ouverture-objet></span></div>
+  <p class="ouverture-nom">Bernard Lebel</p>
+  <p class="ouverture-ligne">Jongleur · magicien · agent d&#39;artistes</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Bernard Lebel" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom">Bernard Lebel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes" aria-current="page">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission">Soumission</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Demander une soumission</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles">Spectacles</a></li><li style="--i:2"><a href="/ateliers" class="menu-lien" data-libelle="Ateliers">Ateliers</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="Agence d&#39;artistes" aria-current="page">Agence d&#39;artistes</a></li><li style="--i:4"><a href="/soumission" class="menu-lien" data-libelle="Soumission">Soumission</a></li></ul>
+  <p><a class="bouton" href="tel:+15149376702">Appeler 514 937-6702</a></p>
+  <p class="menu-region">Partout au Québec</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-agence" id="debut">
+  <div>
+    <h1 class="ouv-titre"><span class="grand-chiffre">4</span><span class="tl" data-effet="lettres-qui-s-etirent">familles</span> <span class="tl tl--jaune" data-effet="lettres-qui-s-etirent">d&#39;artistes</span></h1>
+    <p class="ouv-texte masque-ecran-bas">Bernard Lebel est agent d&#39;artistes : amuseurs publics, artistes de cirque, musiciens de rue et animation ambulante pour vos fêtes, vos festivals et vos événements.</p>
+    <p class="ouv-actions"><a href="/soumission?type=artistes" class="bouton" data-libelle="Soumission" data-action-principale data-survol="magnetique">Composer mon affiche</a><span class="ouv-info" data-info-cle>Échassiers, acrobates, fanfares, mimes, Père Noël</span></p>
+  </div>
+  <ul class="ouv-mosaique" data-iris-centre><li data-effet="mosaique-agence"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-cirque-1280.webp" srcset="/assets/images/tuile-cirque-480.webp 480w, /assets/images/tuile-cirque-640.webp 640w, /assets/images/tuile-cirque-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 16vw" alt="Une acrobate aux tissus aériens rouges" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></li><li data-effet="mosaique-agence"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-magicien-640.webp" srcset="/assets/images/ag-magicien-480.webp 480w, /assets/images/ag-magicien-640.webp 640w" sizes="(max-width: 760px) 30vw, 16vw" alt="Un magicien en habit mauve et chapeau haut-de-forme" width="640" height="800" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></li><li data-effet="mosaique-agence"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-musiciens-1280.webp" srcset="/assets/images/tuile-musiciens-480.webp 480w, /assets/images/tuile-musiciens-640.webp 640w, /assets/images/tuile-musiciens-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 16vw" alt="Quatre musiciens dixie en canotier, au bord de l&#39;eau" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></li><li data-effet="mosaique-agence"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-fees-640.webp" srcset="/assets/images/ag-fees-480.webp 480w, /assets/images/ag-fees-640.webp 640w" sizes="(max-width: 760px) 30vw, 16vw" alt="Deux fées aux ailes lumineuses dans la nuit" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li data-effet="mosaique-agence"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/tuile-amuseurs-1280.webp" srcset="/assets/images/tuile-amuseurs-480.webp 480w, /assets/images/tuile-amuseurs-640.webp 640w, /assets/images/tuile-amuseurs-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 16vw" alt="Un clown ballouniste et son chien en ballon bleu" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li data-effet="mosaique-agence"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-mimes-640.webp" srcset="/assets/images/ag-mimes-480.webp 480w, /assets/images/ag-mimes-640.webp 640w" sizes="(max-width: 760px) 30vw, 16vw" alt="Deux mimes en marinière" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure></li></ul>
+</section>
+<div class="filtres fond-blanc" role="group" aria-label="Filtrer par famille">
+  <ul><li><button type="button" class="filtre" data-famille="toutes" aria-pressed="true">Toutes</button></li><li><button type="button" class="filtre" data-famille="amuseurs" aria-pressed="false">Amuseurs publics</button></li><li><button type="button" class="filtre" data-famille="cirque" aria-pressed="false">Artistes de cirque</button></li><li><button type="button" class="filtre" data-famille="musiciens" aria-pressed="false">Musiciens de rue</button></li><li><button type="button" class="filtre" data-famille="ambulante" aria-pressed="false">Animation ambulante et personnages</button></li></ul>
+</div>
+<section class="familles fond-blanc" id="familles">
+  <div class="conteneur">
+    <h2 class="visuellement-cache">Quatre familles d&#39;artistes</h2>
+    <article class="famille" id="amuseurs">
+      <div>
+        <h2 data-anime="lignes">Amuseurs publics</h2>
+        <ul class="numeros" data-anime="cascade"><li>Échassiers</li><li>Magiciens</li><li>Magicien distingué</li><li>Diaboliste</li><li>Jongleurs et jongleuses</li><li>Ballounistes</li><li>Clowns</li><li>Monocyclistes</li><li>Monocycliste girafe</li><li>Maquillage de fantaisie</li></ul>
+      </div>
+      <ul class="famille-photos" data-anime="cascade"><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-monocycle-640.webp" srcset="/assets/images/ag-monocycle-480.webp 480w, /assets/images/ag-monocycle-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un monocycliste jongle sur un sentier" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Monocycliste</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-magicien-640.webp" srcset="/assets/images/ag-magicien-480.webp 480w, /assets/images/ag-magicien-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un magicien en habit mauve et chapeau haut-de-forme" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Magicien</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-jongleuse-640.webp" srcset="/assets/images/ag-jongleuse-480.webp 480w, /assets/images/ag-jongleuse-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Une jongleuse costumée sur fond noir" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Jongleuse</figcaption>
+</figure></li></ul>
+    </article><article class="famille" id="cirque">
+      <div>
+        <h2 data-anime="lignes">Artistes de cirque</h2>
+        <ul class="numeros" data-anime="cascade"><li>Cerceau aérien</li><li>Tissus</li><li>Mât chinois</li><li>Trapèze triangle en trio</li><li>Trampoline</li><li>High fall</li><li>Cracheur de feu</li><li>Fées lumineuses</li><li>Cirque pour jeune public</li></ul>
+      </div>
+      <ul class="famille-photos" data-anime="cascade"><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-cerceau-640.webp" srcset="/assets/images/ag-cerceau-480.webp 480w, /assets/images/ag-cerceau-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Une artiste au cerceau aérien sous le ciel" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Cerceau aérien</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-feu-640.webp" srcset="/assets/images/ag-feu-480.webp 480w, /assets/images/ag-feu-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un cracheur de feu en plein air" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Cracheur de feu</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-fees-640.webp" srcset="/assets/images/ag-fees-480.webp 480w, /assets/images/ag-fees-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Deux fées aux ailes lumineuses dans la nuit" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Fées lumineuses</figcaption>
+</figure></li></ul>
+    </article><article class="famille" id="musiciens">
+      <div>
+        <h2 data-anime="lignes">Musiciens de rue</h2>
+        <ul class="numeros" data-anime="cascade"><li>Dixie</li><li>Fanfare</li><li>Orgue de barbarie</li><li>Accordéoniste</li><li>Sonorisateur de scène</li></ul>
+      </div>
+      <ul class="famille-photos" data-anime="cascade"><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-fanfare-640.webp" srcset="/assets/images/ag-fanfare-480.webp 480w, /assets/images/ag-fanfare-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Une fanfare de rue en uniformes bleus" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Fanfare</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-orgue-640.webp" srcset="/assets/images/ag-orgue-480.webp 480w, /assets/images/ag-orgue-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un joueur d&#39;orgue de barbarie en chapeau" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Orgue de barbarie</figcaption>
+</figure></li></ul>
+    </article><article class="famille" id="ambulante">
+      <div>
+        <h2 data-anime="lignes">Animation ambulante et personnages</h2>
+        <ul class="numeros" data-anime="cascade"><li>Caricature</li><li>Mimes</li><li>Statue vivante</li><li>Personnage de pirate</li><li>Personnages hivernaux</li><li>Père Noël et ses lutins</li><li>Robot lumineux</li><li>Serveurs gaffeurs</li><li>Vélocipède</li><li>Tennis man</li><li>Diseuse de bonne aventure</li><li>Kermesse</li></ul>
+      </div>
+      <ul class="famille-photos" data-anime="cascade"><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-mimes-640.webp" srcset="/assets/images/ag-mimes-480.webp 480w, /assets/images/ag-mimes-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Deux mimes en marinière" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Mimes</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-serveurs-640.webp" srcset="/assets/images/ag-serveurs-480.webp 480w, /assets/images/ag-serveurs-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Deux serveurs gaffeurs renversent leurs verres" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Serveurs gaffeurs</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-robot-640.webp" srcset="/assets/images/ag-robot-480.webp 480w, /assets/images/ag-robot-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un personnage au costume lumineux multicolore" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Robot lumineux</figcaption>
+</figure></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ag-voyante-640.webp" srcset="/assets/images/ag-voyante-480.webp 480w, /assets/images/ag-voyante-640.webp 640w" sizes="(max-width: 760px) 45vw, 18vw" alt="Une diseuse de bonne aventure et sa boule de cristal" width="640" height="800" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Diseuse de bonne aventure</figcaption>
+</figure></li></ul>
+    </article>
+  </div>
+</section>
+<section class="comment" id="comment">
+  <div class="conteneur">
+    <h2 class="titre-section" data-anime="lignes">Comment ça se passe</h2>
+    <ol class="etapes" data-anime="cascade">
+      <li><strong>Vous décrivez votre événement</strong>Date, lieu, public attendu, durée : dans la soumission ou au téléphone.</li>
+      <li><strong>Bernard propose des artistes</strong>Selon votre public et votre espace, parmi les quatre familles de l&#39;agence.</li>
+      <li><strong>Les artistes viennent animer</strong>Sur scène ou en animation ambulante, selon le numéro.</li>
+    </ol>
+    <p class="comment-fin" data-anime><span>Une fête, un festival, un événement ?</span><a href="/soumission?type=artistes" class="bouton" data-libelle="Soumission">Demander des artistes</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><strong>Bernard Lebel</strong></p>
+      <p>Spectacles de cirque, ateliers et artistes pour les écoles, les CPE, les camps de jour, les villes, les festivals, les aînés et les entreprises.</p>
+    </div>
+    <div>
+      <p><strong>Partout au Québec</strong></p>
+      <p><a href="tel:+15149376702">514 937-6702</a><br><a href="mailto:info@bernardlebel.ca">info@bernardlebel.ca</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes" aria-current="page">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission">Soumission</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Bernard</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/bernard.lebel.58" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@bernardlebel9907" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Bernard Lebel</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+15149376702">Appeler</a>
+  <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Soumission</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,2608 @@
+{
+  "grok/spectacles-ouverture": {
+    "nom": "grok/spectacles-ouverture",
+    "source": "recu/grok/spectacles-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une vieille valise de cuir ouverte sur une petite scène, des quilles de jonglerie qui en dépassent, un chapeau melon posé dessus",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "17ccef1f2d931432",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 47%"
+    },
+    "cadrage": "46% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/spectacles-ouverture-640.webp",
+      "grok/spectacles-ouverture-1280.webp",
+      "grok/spectacles-ouverture-1920.webp",
+      "grok/spectacles-ouverture-mobile-640.webp",
+      "grok/spectacles-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/spectacles-ouverture-640.webp": 22922,
+      "grok/spectacles-ouverture-1280.webp": 60224,
+      "grok/spectacles-ouverture-1920.webp": 99400,
+      "grok/spectacles-ouverture-mobile-640.webp": 45842,
+      "grok/spectacles-ouverture-mobile-1080.webp": 93422
+    },
+    "media": "c.media({ nom: 'grok/spectacles-ouverture', alt: \"Une vieille valise de cuir ouverte sur une petite scène, des quilles de jonglerie qui en dépassent, un chapeau melon posé dessus\", cadrage: '46% 48%', cadrageMobile: '48% 47%', sizes: '100vw', priorite: true })"
+  },
+  "grok/ateliers-ouverture": {
+    "nom": "grok/ateliers-ouverture",
+    "source": "recu/grok/ateliers-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Le matériel d'un atelier de cirque posé sur des tapis bleus : foulards, balles, anneaux, quilles, diabolo et assiettes chinoises",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "62e3a82e003d0534",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 55%"
+    },
+    "cadrage": "48% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ateliers-ouverture-640.webp",
+      "grok/ateliers-ouverture-1280.webp",
+      "grok/ateliers-ouverture-1920.webp",
+      "grok/ateliers-ouverture-mobile-640.webp",
+      "grok/ateliers-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ateliers-ouverture-640.webp": 23418,
+      "grok/ateliers-ouverture-1280.webp": 75072,
+      "grok/ateliers-ouverture-1920.webp": 144788,
+      "grok/ateliers-ouverture-mobile-640.webp": 61758,
+      "grok/ateliers-ouverture-mobile-1080.webp": 137104
+    },
+    "media": "c.media({ nom: 'grok/ateliers-ouverture', alt: \"Le matériel d'un atelier de cirque posé sur des tapis bleus : foulards, balles, anneaux, quilles, diabolo et assiettes chinoises\", cadrage: '48% 41%', cadrageMobile: '48% 55%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accueil-chez-vous": {
+    "nom": "grok/accueil-chez-vous",
+    "source": "recu/grok/accueil-chez-vous.jpg",
+    "role": "section-fond",
+    "alt": "Une salle polyvalente vide au plancher de bois, avec quelques accessoires de cirque posés au sol, prête pour un spectacle",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "924ff8e126b4c57e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "49% 59%"
+    },
+    "cadrage": "51% 59%",
+    "sujet": {
+      "x": 34.4,
+      "y": 38.9,
+      "l": 37.5,
+      "h": 38.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-chez-vous-640.webp",
+      "grok/accueil-chez-vous-1280.webp",
+      "grok/accueil-chez-vous-1920.webp",
+      "grok/accueil-chez-vous-mobile-640.webp",
+      "grok/accueil-chez-vous-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-chez-vous-640.webp": 15488,
+      "grok/accueil-chez-vous-1280.webp": 38646,
+      "grok/accueil-chez-vous-1920.webp": 64216,
+      "grok/accueil-chez-vous-mobile-640.webp": 36208,
+      "grok/accueil-chez-vous-mobile-1080.webp": 73020
+    },
+    "media": "c.media({ nom: 'grok/accueil-chez-vous', alt: \"Une salle polyvalente vide au plancher de bois, avec quelques accessoires de cirque posés au sol, prête pour un spectacle\", cadrage: '51% 59%', cadrageMobile: '49% 59%', sizes: '100vw' })"
+  },
+  "grok/soumission-fond": {
+    "nom": "grok/soumission-fond",
+    "source": "recu/grok/soumission-fond.jpg",
+    "role": "carte-service",
+    "alt": "Un chapeau melon, des lunettes rondes et un nœud papillon rouge posés sur un fond bleu",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "2b8f8e7d1d3e0c79",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "53% 50%",
+    "sujet": {
+      "x": 13.6,
+      "y": 24.1,
+      "l": 68.2,
+      "h": 52.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 248,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/soumission-fond-480.webp",
+      "grok/soumission-fond-640.webp",
+      "grok/soumission-fond-1168.webp"
+    ],
+    "poids": {
+      "grok/soumission-fond-480.webp": 10532,
+      "grok/soumission-fond-640.webp": 17326,
+      "grok/soumission-fond-1168.webp": 51062
+    },
+    "media": "c.media({ nom: 'grok/soumission-fond', alt: \"Un chapeau melon, des lunettes rondes et un nœud papillon rouge posés sur un fond bleu\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Une quille de jonglerie seule sur une scène vide, les balles qui roulent au loin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f475fa516ec5e95c",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "49% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 96.9,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 15800,
+      "grok/page-404-1280.webp": 39080,
+      "grok/page-404-1600.webp": 51162,
+      "grok/page-404-mobile-640.webp": 20864
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une quille de jonglerie seule sur une scène vide, les balles qui roulent au loin\", cadrage: '49% 42%', cadrageMobile: '50% 42%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "ben-jongleur": {
+    "nom": "ben-jongleur",
+    "source": "recu/ben-costume-propre.png",
+    "role": "galerie",
+    "alt": "Bernard Lebel en Monsieur Ben : chapeau melon rouge, lunettes rondes, veston blanc, la main levée",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "aa7d5122e8787c5f",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 12.4,
+      "y": 0,
+      "l": 78.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 1129,
+      "height": 847,
+      "source": [
+        1131,
+        847
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 1129 px après recadrage)"
+    ],
+    "fichiers": [
+      "ben-jongleur-640.webp",
+      "ben-jongleur-960.webp",
+      "ben-jongleur-1280.webp"
+    ],
+    "poids": {
+      "ben-jongleur-640.webp": 54722,
+      "ben-jongleur-960.webp": 93288,
+      "ben-jongleur-1280.webp": 131556
+    },
+    "media": "c.media({ nom: 'ben-jongleur', alt: \"Bernard Lebel en Monsieur Ben : chapeau melon rouge, lunettes rondes, veston blanc, la main levée\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "metier-spectacles": {
+    "nom": "metier-spectacles",
+    "source": "recu/bernard-lebel-artiste-amuseur.png",
+    "role": "carte-service",
+    "alt": "Monsieur Ben en scène devant un mur de briques, une valise et deux balles jaunes",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "1c916ae69667956f",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 1,
+      "l": 100,
+      "h": 99
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 96,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "metier-spectacles-480.webp",
+      "metier-spectacles-640.webp"
+    ],
+    "poids": {
+      "metier-spectacles-480.webp": 41634,
+      "metier-spectacles-640.webp": 82496
+    },
+    "media": "c.media({ nom: 'metier-spectacles', alt: \"Monsieur Ben en scène devant un mur de briques, une valise et deux balles jaunes\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "metier-ateliers": {
+    "nom": "metier-ateliers",
+    "source": "recu/maxresdefault-3.jpg",
+    "role": "carte-service",
+    "alt": "Des enfants font tourner des assiettes chinoises dans un gymnase",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "99261e6aa62cd7c4",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 13.7,
+      "l": 100,
+      "h": 86.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 506,
+      "top": 0,
+      "width": 576,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168"
+    ],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 576 px après recadrage)"
+    ],
+    "fichiers": [
+      "metier-ateliers-480.webp",
+      "metier-ateliers-640.webp"
+    ],
+    "poids": {
+      "metier-ateliers-480.webp": 26450,
+      "metier-ateliers-640.webp": 34742
+    },
+    "media": "c.media({ nom: 'metier-ateliers', alt: \"Des enfants font tourner des assiettes chinoises dans un gymnase\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "metier-agence": {
+    "nom": "metier-agence",
+    "source": "recu/deux-echassiers-deguises-se.jpg",
+    "role": "carte-service",
+    "alt": "Deux échassiers costumés lors d'une fête en plein air",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "db365bd58bdecb59",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 35%",
+    "sujet": {
+      "x": 0.8,
+      "y": 0,
+      "l": 99.2,
+      "h": 99.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "metier-agence-480.webp",
+      "metier-agence-640.webp"
+    ],
+    "poids": {
+      "metier-agence-480.webp": 46378,
+      "metier-agence-640.webp": 64076
+    },
+    "media": "c.media({ nom: 'metier-agence', alt: \"Deux échassiers costumés lors d'une fête en plein air\", cadrage: '50% 35%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "ben-quilles": {
+    "nom": "ben-quilles",
+    "source": "recu/bernard-tenant-trois-quilles.png",
+    "role": "galerie",
+    "alt": "Bernard Lebel en veston blanc, trois quilles en l'air au-dessus de sa tête",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "2917903d4e28882d",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 1.5,
+      "y": 18.3,
+      "l": 92.6,
+      "h": 81.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ben-quilles-480.webp",
+      "ben-quilles-640.webp",
+      "ben-quilles-960.webp"
+    ],
+    "poids": {
+      "ben-quilles-480.webp": 9838,
+      "ben-quilles-640.webp": 13910,
+      "ben-quilles-960.webp": 24556
+    },
+    "media": "c.media({ nom: 'ben-quilles', alt: \"Bernard Lebel en veston blanc, trois quilles en l'air au-dessus de sa tête\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "tuile-amuseurs": {
+    "nom": "tuile-amuseurs",
+    "source": "recu/clown-ballon-bleu-forme.jpg",
+    "role": "vignette",
+    "alt": "Un clown ballouniste et son chien en ballon bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4c19df641efdc42d",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 10.4,
+      "y": 0,
+      "l": 89.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 300,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "tuile-amuseurs-480.webp",
+      "tuile-amuseurs-640.webp",
+      "tuile-amuseurs-1280.webp"
+    ],
+    "poids": {
+      "tuile-amuseurs-480.webp": 17580,
+      "tuile-amuseurs-640.webp": 24694,
+      "tuile-amuseurs-1280.webp": 56784
+    },
+    "media": "c.media({ nom: 'tuile-amuseurs', alt: \"Un clown ballouniste et son chien en ballon bleu\", cadrage: '47% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "tuile-cirque": {
+    "nom": "tuile-cirque",
+    "source": "recu/artiste-cirque-rubans-rideau.jpg",
+    "role": "vignette",
+    "alt": "Une acrobate aux tissus aériens rouges",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "e757d0e5f8337e41",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 24.1,
+      "y": 6.1,
+      "l": 72.4,
+      "h": 93.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 90,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "tuile-cirque-480.webp",
+      "tuile-cirque-640.webp",
+      "tuile-cirque-1280.webp"
+    ],
+    "poids": {
+      "tuile-cirque-480.webp": 14660,
+      "tuile-cirque-640.webp": 21138,
+      "tuile-cirque-1280.webp": 47094
+    },
+    "media": "c.media({ nom: 'tuile-cirque', alt: \"Une acrobate aux tissus aériens rouges\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "tuile-musiciens": {
+    "nom": "tuile-musiciens",
+    "source": "recu/quates-musiciens-exterieur-levant.jpg",
+    "role": "vignette",
+    "alt": "Quatre musiciens dixie en canotier, au bord de l'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1f1e07c3651de702",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 7.3,
+      "l": 100,
+      "h": 92.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 150,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "tuile-musiciens-480.webp",
+      "tuile-musiciens-640.webp",
+      "tuile-musiciens-1280.webp"
+    ],
+    "poids": {
+      "tuile-musiciens-480.webp": 33524,
+      "tuile-musiciens-640.webp": 46674,
+      "tuile-musiciens-1280.webp": 100008
+    },
+    "media": "c.media({ nom: 'tuile-musiciens', alt: \"Quatre musiciens dixie en canotier, au bord de l'eau\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "tuile-ambulante": {
+    "nom": "tuile-ambulante",
+    "source": "recu/homme-deguise-statue-marbre.jpg",
+    "role": "vignette",
+    "alt": "Une statue vivante tout en blanc, assise",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2365035eef43fddd",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 20.5,
+      "y": 1.6,
+      "l": 71.5,
+      "h": 98.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 246,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "tuile-ambulante-480.webp",
+      "tuile-ambulante-640.webp",
+      "tuile-ambulante-1280.webp"
+    ],
+    "poids": {
+      "tuile-ambulante-480.webp": 19206,
+      "tuile-ambulante-640.webp": 27772,
+      "tuile-ambulante-1280.webp": 64914
+    },
+    "media": "c.media({ nom: 'tuile-ambulante', alt: \"Une statue vivante tout en blanc, assise\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "spec-valises": {
+    "nom": "spec-valises",
+    "source": "recu/bernard-lebel-artiste-amuseur.png",
+    "role": "carte-service",
+    "alt": "Monsieur Ben ouvre sa valise devant un mur de briques",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "243d84f22c2b5eb5",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "30% 40%",
+    "sujet": {
+      "x": 1.4,
+      "y": 1,
+      "l": 88.6,
+      "h": 99
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "spec-valises-480.webp",
+      "spec-valises-640.webp",
+      "spec-valises-1168.webp"
+    ],
+    "poids": {
+      "spec-valises-480.webp": 27236,
+      "spec-valises-640.webp": 42650,
+      "spec-valises-1168.webp": 171800
+    },
+    "media": "c.media({ nom: 'spec-valises', alt: \"Monsieur Ben ouvre sa valise devant un mur de briques\", cadrage: '30% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "spec-apprenti": {
+    "nom": "spec-apprenti",
+    "source": "recu/apprenti-mentor-spectacle.png",
+    "role": "carte-service",
+    "alt": "Le mentor et son apprenti, ébahis, dans le décor coloré du spectacle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "18cf6272fb030d6d",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 7.8,
+      "y": 5.4,
+      "l": 81.5,
+      "h": 94.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "spec-apprenti-480.webp",
+      "spec-apprenti-640.webp",
+      "spec-apprenti-1168.webp"
+    ],
+    "poids": {
+      "spec-apprenti-480.webp": 33814,
+      "spec-apprenti-640.webp": 49590,
+      "spec-apprenti-1168.webp": 150206
+    },
+    "media": "c.media({ nom: 'spec-apprenti', alt: \"Le mentor et son apprenti, ébahis, dans le décor coloré du spectacle\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "spec-cousins": {
+    "nom": "spec-cousins",
+    "source": "recu/deux-jongleurs-devant-scene.png",
+    "role": "carte-service",
+    "alt": "Les Cousins sur leurs monocycles, des quilles rouges dans les mains",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "90a07bd8a596c858",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 55%",
+    "sujet": {
+      "x": 24.9,
+      "y": 29.1,
+      "l": 42.9,
+      "h": 63.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "spec-cousins-480.webp",
+      "spec-cousins-640.webp",
+      "spec-cousins-1168.webp"
+    ],
+    "poids": {
+      "spec-cousins-480.webp": 31358,
+      "spec-cousins-640.webp": 49226,
+      "spec-cousins-1168.webp": 145700
+    },
+    "media": "c.media({ nom: 'spec-cousins', alt: \"Les Cousins sur leurs monocycles, des quilles rouges dans les mains\", cadrage: '45% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "spec-mario": {
+    "nom": "spec-mario",
+    "source": "recu/mario-bernard-devant-fond.jpg",
+    "role": "carte-service",
+    "alt": "Mario tient un canard blanc, Bernard tient ses quilles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5f74b64138a68119",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 11.6,
+      "l": 100,
+      "h": 88.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 109,
+      "top": 0,
+      "width": 1731,
+      "height": 1298,
+      "source": [
+        1948,
+        1298
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "spec-mario-480.webp",
+      "spec-mario-640.webp",
+      "spec-mario-1168.webp"
+    ],
+    "poids": {
+      "spec-mario-480.webp": 18626,
+      "spec-mario-640.webp": 27236,
+      "spec-mario-1168.webp": 63708
+    },
+    "media": "c.media({ nom: 'spec-mario', alt: \"Mario tient un canard blanc, Bernard tient ses quilles\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "spec-visite": {
+    "nom": "spec-visite",
+    "source": "recu/bernard-lebel-devant-micro.jpg",
+    "role": "carte-service",
+    "alt": "Bernard Lebel au micro devant des accessoires de cirque",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f3ce41324f700cbc",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "55% 35%",
+    "sujet": {
+      "x": 38,
+      "y": 22.9,
+      "l": 31.8,
+      "h": 76.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "spec-visite-480.webp",
+      "spec-visite-640.webp",
+      "spec-visite-1168.webp"
+    ],
+    "poids": {
+      "spec-visite-480.webp": 21612,
+      "spec-visite-640.webp": 32022,
+      "spec-visite-1168.webp": 68228
+    },
+    "media": "c.media({ nom: 'spec-visite', alt: \"Bernard Lebel au micro devant des accessoires de cirque\", cadrage: '55% 35%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "spec-mille": {
+    "nom": "spec-mille",
+    "source": "recu/ben-costume-propre.png",
+    "role": "carte-service",
+    "alt": "Monsieur Ben, chapeau melon rouge et lunettes rondes, la main levée",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "f310c2fada9bcacd",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "45% 40%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 78.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1129,
+      "height": 847,
+      "source": [
+        1131,
+        847
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "spec-mille-480.webp",
+      "spec-mille-640.webp",
+      "spec-mille-1168.webp"
+    ],
+    "poids": {
+      "spec-mille-480.webp": 35736,
+      "spec-mille-640.webp": 54560,
+      "spec-mille-1168.webp": 116236
+    },
+    "media": "c.media({ nom: 'spec-mille', alt: \"Monsieur Ben, chapeau melon rouge et lunettes rondes, la main levée\", cadrage: '45% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "atelier-assiettes": {
+    "nom": "atelier-assiettes",
+    "source": "recu/maxresdefault-2.jpg",
+    "role": "carte-service",
+    "alt": "Des enfants en équilibre font tourner des assiettes chinoises",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f73b45116a2db4c2",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 14.4,
+      "l": 100,
+      "h": 85.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 164,
+      "top": 0,
+      "width": 1080,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "atelier-assiettes-480.webp",
+      "atelier-assiettes-640.webp",
+      "atelier-assiettes-1168.webp"
+    ],
+    "poids": {
+      "atelier-assiettes-480.webp": 16880,
+      "atelier-assiettes-640.webp": 24124,
+      "atelier-assiettes-1168.webp": 45912
+    },
+    "media": "c.media({ nom: 'atelier-assiettes', alt: \"Des enfants en équilibre font tourner des assiettes chinoises\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "atelier-lancer": {
+    "nom": "atelier-lancer",
+    "source": "recu/enfant-jouant-balles-lancant.jpg",
+    "role": "carte-service",
+    "alt": "Un enfant lance une balle dans un jeu d'adresse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "19d88c2db9111d9e",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 16.7,
+      "y": 2.9,
+      "l": 59.6,
+      "h": 97.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 50,
+      "width": 1200,
+      "height": 800,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "atelier-lancer-480.webp",
+      "atelier-lancer-640.webp",
+      "atelier-lancer-1168.webp"
+    ],
+    "poids": {
+      "atelier-lancer-480.webp": 14398,
+      "atelier-lancer-640.webp": 20138,
+      "atelier-lancer-1168.webp": 41514
+    },
+    "media": "c.media({ nom: 'atelier-lancer', alt: \"Un enfant lance une balle dans un jeu d'adresse\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "atelier-echange": {
+    "nom": "atelier-echange",
+    "source": "recu/deux-jongleur-s-echangent.jpg",
+    "role": "carte-service",
+    "alt": "Deux jongleurs s'échangent des balles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e005aa13da305e02",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0.4,
+      "y": 10.3,
+      "l": 44.6,
+      "h": 89.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 1200,
+      "height": 800,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "atelier-echange-480.webp",
+      "atelier-echange-640.webp",
+      "atelier-echange-1168.webp"
+    ],
+    "poids": {
+      "atelier-echange-480.webp": 16574,
+      "atelier-echange-640.webp": 23204,
+      "atelier-echange-1168.webp": 46660
+    },
+    "media": "c.media({ nom: 'atelier-echange', alt: \"Deux jongleurs s'échangent des balles\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "atelier-gymnase": {
+    "nom": "atelier-gymnase",
+    "source": "recu/maxresdefault.jpg",
+    "role": "carte-service",
+    "alt": "Un atelier de cirque dans un grand gymnase",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9630a72dae3be69c",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 4.1,
+      "y": 26.7,
+      "l": 74,
+      "h": 58.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 100,
+      "top": 0,
+      "width": 1080,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "atelier-gymnase-480.webp",
+      "atelier-gymnase-640.webp",
+      "atelier-gymnase-1168.webp"
+    ],
+    "poids": {
+      "atelier-gymnase-480.webp": 15834,
+      "atelier-gymnase-640.webp": 22994,
+      "atelier-gymnase-1168.webp": 45064
+    },
+    "media": "c.media({ nom: 'atelier-gymnase', alt: \"Un atelier de cirque dans un grand gymnase\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "ag-monocycle": {
+    "nom": "ag-monocycle",
+    "source": "recu/homme-monocycle-tenant-trois.jpg",
+    "role": "vignette",
+    "alt": "Un monocycliste jongle sur un sentier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "63113fc234d496eb",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 35%",
+    "sujet": {
+      "x": 16,
+      "y": 10.4,
+      "l": 59.3,
+      "h": 60.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-monocycle-480.webp",
+      "ag-monocycle-640.webp"
+    ],
+    "poids": {
+      "ag-monocycle-480.webp": 66494,
+      "ag-monocycle-640.webp": 93674
+    },
+    "media": "c.media({ nom: 'ag-monocycle', alt: \"Un monocycliste jongle sur un sentier\", cadrage: '50% 35%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-magicien": {
+    "nom": "ag-magicien",
+    "source": "recu/magicien-vetu-habit-mauve.jpg",
+    "role": "vignette",
+    "alt": "Un magicien en habit mauve et chapeau haut-de-forme",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f41da33278528e8f",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 13.2,
+      "y": 0,
+      "l": 86.8,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 480,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-magicien-480.webp",
+      "ag-magicien-640.webp"
+    ],
+    "poids": {
+      "ag-magicien-480.webp": 28788,
+      "ag-magicien-640.webp": 39430
+    },
+    "media": "c.media({ nom: 'ag-magicien', alt: \"Un magicien en habit mauve et chapeau haut-de-forme\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-jongleuse": {
+    "nom": "ag-jongleuse",
+    "source": "recu/jongleuse-affichant-sourire.png",
+    "role": "vignette",
+    "alt": "Une jongleuse costumée sur fond noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "df115cc1c543d98b",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 15.7,
+      "y": 0,
+      "l": 73.7,
+      "h": 62.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-jongleuse-480.webp",
+      "ag-jongleuse-640.webp"
+    ],
+    "poids": {
+      "ag-jongleuse-480.webp": 15872,
+      "ag-jongleuse-640.webp": 22536
+    },
+    "media": "c.media({ nom: 'ag-jongleuse', alt: \"Une jongleuse costumée sur fond noir\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-cerceau": {
+    "nom": "ag-cerceau",
+    "source": "recu/artiste-cirque-cerceau-aerien.jpg",
+    "role": "vignette",
+    "alt": "Une artiste au cerceau aérien sous le ciel",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b789ae0b2de33149",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 19.7,
+      "y": 29,
+      "l": 41.8,
+      "h": 62
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.85,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-cerceau-480.webp",
+      "ag-cerceau-640.webp"
+    ],
+    "poids": {
+      "ag-cerceau-480.webp": 9780,
+      "ag-cerceau-640.webp": 14180
+    },
+    "media": "c.media({ nom: 'ag-cerceau', alt: \"Une artiste au cerceau aérien sous le ciel\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-feu": {
+    "nom": "ag-feu",
+    "source": "recu/cracheur-feu-torche.jpg",
+    "role": "vignette",
+    "alt": "Un cracheur de feu en plein air",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fa22dd47dd4968f8",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "62% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 28,
+      "l": 87.8,
+      "h": 72
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 96,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-feu-480.webp",
+      "ag-feu-640.webp"
+    ],
+    "poids": {
+      "ag-feu-480.webp": 40474,
+      "ag-feu-640.webp": 55154
+    },
+    "media": "c.media({ nom: 'ag-feu', alt: \"Un cracheur de feu en plein air\", cadrage: '62% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-fees": {
+    "nom": "ag-fees",
+    "source": "recu/artistes-deguises-fees-lumineuses.jpg",
+    "role": "vignette",
+    "alt": "Deux fées aux ailes lumineuses dans la nuit",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a05bff7933b7a99b",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 17.4,
+      "l": 100,
+      "h": 77.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-fees-480.webp",
+      "ag-fees-640.webp"
+    ],
+    "poids": {
+      "ag-fees-480.webp": 34950,
+      "ag-fees-640.webp": 49754
+    },
+    "media": "c.media({ nom: 'ag-fees', alt: \"Deux fées aux ailes lumineuses dans la nuit\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-fanfare": {
+    "nom": "ag-fanfare",
+    "source": "recu/trois-musiciens-rues-jouant.jpg",
+    "role": "vignette",
+    "alt": "Une fanfare de rue en uniformes bleus",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "91620275f3f595f4",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 16.5,
+      "l": 100,
+      "h": 83.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 180,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-fanfare-480.webp",
+      "ag-fanfare-640.webp"
+    ],
+    "poids": {
+      "ag-fanfare-480.webp": 38394,
+      "ag-fanfare-640.webp": 54378
+    },
+    "media": "c.media({ nom: 'ag-fanfare', alt: \"Une fanfare de rue en uniformes bleus\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-orgue": {
+    "nom": "ag-orgue",
+    "source": "recu/homme-portant-habit-souriant.png",
+    "role": "vignette",
+    "alt": "Un joueur d'orgue de barbarie en chapeau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e5830311a738b296",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0.5,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-orgue-480.webp",
+      "ag-orgue-640.webp"
+    ],
+    "poids": {
+      "ag-orgue-480.webp": 28676,
+      "ag-orgue-640.webp": 45058
+    },
+    "media": "c.media({ nom: 'ag-orgue', alt: \"Un joueur d'orgue de barbarie en chapeau\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-mimes": {
+    "nom": "ag-mimes",
+    "source": "recu/deux-mimes-regardant-camera.jpg",
+    "role": "vignette",
+    "alt": "Deux mimes en marinière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "68e1eb7e27b1053f",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 14.7,
+      "l": 100,
+      "h": 85.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-mimes-480.webp",
+      "ag-mimes-640.webp"
+    ],
+    "poids": {
+      "ag-mimes-480.webp": 36146,
+      "ag-mimes-640.webp": 49498
+    },
+    "media": "c.media({ nom: 'ag-mimes', alt: \"Deux mimes en marinière\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-serveurs": {
+    "nom": "ag-serveurs",
+    "source": "recu/deux-serveurs-renversant-verres.jpg",
+    "role": "vignette",
+    "alt": "Deux serveurs gaffeurs renversent leurs verres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "05e2e6914d596863",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 1.3,
+      "l": 100,
+      "h": 98.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-serveurs-480.webp",
+      "ag-serveurs-640.webp"
+    ],
+    "poids": {
+      "ag-serveurs-480.webp": 16448,
+      "ag-serveurs-640.webp": 22472
+    },
+    "media": "c.media({ nom: 'ag-serveurs', alt: \"Deux serveurs gaffeurs renversent leurs verres\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-robot": {
+    "nom": "ag-robot",
+    "source": "recu/personnage-costume-lumineux-multicolore.jpg",
+    "role": "vignette",
+    "alt": "Un personnage au costume lumineux multicolore",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d927c0376162c661",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 14,
+      "y": 2.3,
+      "l": 82.7,
+      "h": 97.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-robot-480.webp",
+      "ag-robot-640.webp"
+    ],
+    "poids": {
+      "ag-robot-480.webp": 27500,
+      "ag-robot-640.webp": 38294
+    },
+    "media": "c.media({ nom: 'ag-robot', alt: \"Un personnage au costume lumineux multicolore\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "ag-voyante": {
+    "nom": "ag-voyante",
+    "source": "recu/femme-tenant-boule-crystal.jpg",
+    "role": "vignette",
+    "alt": "Une diseuse de bonne aventure et sa boule de cristal",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1d52331ff496c205",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 40%",
+    "sujet": {
+      "x": 6.5,
+      "y": 0,
+      "l": 93.5,
+      "h": 79.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 265,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1200,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ag-voyante-480.webp",
+      "ag-voyante-640.webp"
+    ],
+    "poids": {
+      "ag-voyante-480.webp": 26028,
+      "ag-voyante-640.webp": 36350
+    },
+    "media": "c.media({ nom: 'ag-voyante', alt: \"Une diseuse de bonne aventure et sa boule de cristal\", cadrage: '47% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  }
+}

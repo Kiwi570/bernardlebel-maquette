@@ -1,0 +1,7 @@
+{
+  "siteActuel": "bernardlebel.ca",
+  "pagesTypes": ["/", "/spectacles", "/ateliers", "/agence", "/soumission"],
+  "effets": ["jonglerie", "lettres-qui-s-etirent", "cartes-magicien", "tournee-du-monde", "cotes-de-scene", "quille-qui-tourne", "ruban-clients", "mosaique-rebond", "chapeau-bouton", "dosage-cirque-magie", "accessoires-qui-tombent", "balles-des-etapes", "mosaique-agence"],
+  "lieuxReels": ["Laval", "Saint-Eustache", "Saint-Germain-de-Grantham", "Montréal", "Waterloo", "Terrebonne", "Fabreville", "Saint-Guillaume", "Dorval", "La Tuque", "Gatineau", "Rivière-du-Loup", "Brossard", "Nominingue", "Québec", "Martinique", "Japon", "Suisse", "France", "Arabie saoudite", "Saint-Pierre-et-Miquelon"],
+  "momentGestes": [".balle[data-public=\"cpe\"]", ".balle[data-public=\"ville\"]", "#offre-ville [data-changer]"]
+}

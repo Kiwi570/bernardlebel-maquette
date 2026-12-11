@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "PerformingGroup",
+  "name": "Bernard Lebel",
+  "alternateName": "Monsieur Ben",
+  "url": "https://bernardlebel-maquette.vercel.app/",
+  "telephone": "+1-514-937-6702",
+  "email": "info@bernardlebel.ca",
+  "areaServed": "Québec",
+  "description": "Jongleur, magicien, agent d'artistes et concepteur d'ateliers de cirque au Québec : spectacles pour écoles, CPE, camps de jour, municipalités, festivals, aînés et entreprises.",
+  "sameAs": ["https://www.facebook.com/bernard.lebel.58", "https://www.youtube.com/@bernardlebel9907"]
+}

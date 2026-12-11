@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bernard Lebel · trois directions</title>
+<meta name="claude:search" content="Planche de trois directions artistiques pour la maquette du site d'un jongleur et magicien québécois. Chaque direction montre sa palette avec les contrastes mesurés, sa police de titres, le plan de l'accueil et le moment de l'accueil en une phrase. Une petite scène animée illustre chaque idée.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Manrope:wght@400;600;700&family=Rubik:wght@500;800&family=Plus+Jakarta+Sans:wght@400;600&family=Caprasimo&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE planche de décision, claire et directe
+   IDEA trois affiches côte à côte, chacune dans sa vraie police
+   PICTURE une mini-scène animée par direction
+   COLOUR fond neutre, chaque carte porte sa propre palette
+   TYPE Manrope pour la planche, polices des directions dans les cartes */
+:root{color-scheme:light;--bg:#ecebe6;--ink:#17171c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding:28px max(4vw,16px) 8px;max-width:1500px;margin:auto}
+header h1{font:800 clamp(26px,3vw,38px)/1.05 Manrope,sans-serif;margin:0 0 6px}
+header p{margin:0;max-width:75ch;color:#45454d}
+.polices{margin-top:12px;font-size:13px;color:#45454d;background:#fff;border-radius:10px;padding:10px 14px}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:18px max(4vw,16px) 40px;max-width:1500px;margin:auto}
+@media(max-width:1100px){.grille{grid-template-columns:minmax(0,1fr)}}
+.carte{border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 1px 0 #0001,0 10px 30px -18px #0004}
+.scene{position:relative;height:300px;overflow:hidden;padding:22px}
+.badge{display:inline-block;font:700 12px/1 Manrope;padding:6px 10px;border-radius:99px;background:#fff;color:#17171c;margin-bottom:10px}
+.corps{padding:18px 22px 22px;display:grid;gap:12px}
+.corps h3{margin:0;font:700 13px/1.2 Manrope;color:#6a6a72}
+.corps p{margin:0}
+.pal{display:flex;gap:6px;flex-wrap:wrap}
+.pal span{flex:1 1 90px;border-radius:10px;padding:10px 8px 8px;font:600 11px/1.3 Manrope;min-height:58px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #0001}
+.moment{background:#f5f4ef;border-radius:12px;padding:12px 14px}
+.moment b{display:block;margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font:600 12px/1 Manrope;background:#f0efe9;border-radius:99px;padding:6px 9px}
+ol{margin:0;padding-left:20px}
+.reco{background:#16163A;color:#fff}
+</style>
+</head>
+<body>
+<header>
+<h1>Bernard Lebel · trois directions</h1>
+<p>Chaque direction a sa palette, sa police de titres et son moment d'accueil. Les données citées viennent toutes du site actuel. Les photos du client viendront habiller la direction choisie.</p>
+<p class="polices"><b>Polices des dix dernières maquettes :</b> Archivo Expanded, Besley, Fraunces (×2), Big Shoulders Display, League Spartan, Young Serif, Gloock (×2), Archivo. Aucune n'est reprise ici.</p>
+</header>
+
+<main class="grille">
+<!-- A -->
+<style>
+.a .scene{background:#1E2BB8;color:#fff;font-family:Manrope}
+.a .titre{font:900 clamp(30px,3.3vw,44px)/.9 Anybody,sans-serif;font-stretch:72%;text-transform:uppercase;letter-spacing:-.01em;margin:6px 0 0;animation:etire 3.2s ease-in-out infinite alternate}
+@keyframes etire{from{font-stretch:62%}to{font-stretch:118%}}
+.a .sous{font-size:13px;opacity:.85;margin:8px 0 0;max-width:26ch}
+.a .chips{display:flex;gap:6px;flex-wrap:wrap;max-width:62%;margin-top:12px;position:relative;z-index:1}
+.a .chips i{font:700 11px/1 Manrope;font-style:normal;background:#FFC93C;color:#16163A;border-radius:99px;padding:6px 9px}
+.jongle{position:absolute;right:24px;bottom:24px;width:130px;height:220px}
+.jongle b{position:absolute;width:26px;height:26px;border-radius:50%;left:0;bottom:0;animation:jx 1.8s linear infinite,jy .9s cubic-bezier(.33,0,.67,0) infinite alternate}
+.jongle b:nth-child(1){background:#FFC93C}.jongle b:nth-child(2){background:#FF5A3C;animation-delay:-.6s,-.3s}.jongle b:nth-child(3){background:#fff;animation-delay:-1.2s,-.6s}
+@keyframes jx{0%{transform:translateX(10px)}50%{transform:translateX(100px)}100%{transform:translateX(10px)}}
+@keyframes jy{from{bottom:0}to{bottom:190px}}
+.a .main{position:absolute;right:20px;bottom:10px;width:140px;height:10px;border-radius:9px;background:#fff3}
+</style>
+<article class="carte a">
+<div class="scene">
+<span class="badge">A · Le numéro · contre-pied</span>
+<p class="titre">Vous êtes<br>qui, au juste&nbsp;?</p>
+<p class="sous">Attrapez une balle : Monsieur Ben vous montre ce qui convient à votre public.</p>
+<div class="jongle"><b></b><b></b><b></b></div><div class="main"></div>
+<div class="chips"><i>École</i><i>CPE</i><i>Camp de jour</i><i>Municipalité</i><i>Aînés</i><i>Entreprise</i></div>
+</div>
+<div class="corps">
+<p><b>Ambiance.</b> Affiche de cirque d'aujourd'hui, en grands aplats : bleu piste, jaune projecteur, balles rouges. Franc, joyeux, jamais enfantin : ce sont des directrices et des coordonnateurs qui achètent.</p>
+<div class="pal">
+<span style="background:#1E2BB8;color:#fff">Fond dominant<br>#1E2BB8</span>
+<span style="background:#fff">2e fond (catalogue, formulaire)<br>#FFFFFF</span>
+<span style="background:#16163A;color:#fff">Appel final<br>#16163A</span>
+<span style="background:#FFC93C;color:#16163A">Accent boutons<br>#FFC93C · 11,3:1</span>
+</div>
+<p><b>Titres.</b> Anybody, largeur variable, en capitales serrées, très grandes et unies : la largeur des lettres s'étire à leur arrivée. Texte : Manrope.</p>
+<div class="moment"><b>Le moment · « Vous êtes ? »</b>Le visiteur attrape une des six balles que jongle Monsieur Ben : école, CPE, camp de jour, municipalité ou festival, aînés, entreprise. Il comprend ce qu'on peut lui proposer, pour quel âge et combien de temps (CPE : <i>Les 1001 tours de Monsieur Ben</i>, 45 à 60 min, 8 ans et moins, montage 5 min après pré-montage). Il peut ensuite demander sa soumission, son public déjà choisi.</div>
+<div class="tags"><span>l'outil utile</span><span>à la main, sur place</span><span>dans l'ouverture même</span><span>remplace « Vous êtes ? »</span></div>
+<p><b>Téléphone.</b> Les balles jonglées au-dessus du titre, grosses cibles au doigt ; le panneau de l'offre glisse dessous.</p>
+<h3>PLAN DE L'ACCUEIL (L'OUTIL D'ABORD)</h3>
+<ol><li>Ouverture : le moment</li><li>Trois métiers : spectacles, ateliers, agence</li><li>Monsieur Ben : 25 ans, du Japon à la Martinique</li><li>Chez vous : 12 × 15 pi, montage 5 min</li><li>Ils l'ont reçu : témoignages et ruban des 33 clients</li><li>L'agence en mosaïque</li><li>Soumission</li></ol>
+<p><b>Petites animations.</b> Lettres qui s'étirent, cartes de spectacles qui se retournent comme des cartes de magicien, quille qui tourne dans les citations, ruban des clients, chapeau d'où sort le bouton final.</p>
+<p><b>Niveau visé.</b> BV Comm (l'outil devient le spectacle) et Vizrok (franc, capitales).</p>
+</div>
+</article>
+
+<!-- B -->
+<style>
+.b .scene{background:#fff;color:#16163A}
+.b .titre{font:800 clamp(28px,3vw,40px)/1 Rubik,sans-serif;margin:6px 0 0;max-width:9ch}
+.b .titre em{font-style:normal;color:#C42A1F}
+.valise{position:absolute;right:24px;bottom:24px;width:150px;height:96px;background:#C42A1F;border-radius:14px;box-shadow:0 14px 24px -12px #0006}
+.valise::before{content:"";position:absolute;left:52px;top:-22px;width:46px;height:26px;border:7px solid #16163A;border-bottom:0;border-radius:14px 14px 0 0}
+.valise::after{content:"";position:absolute;left:0;right:0;top:36px;height:8px;background:#16163A33}
+.couv{position:absolute;right:24px;bottom:120px;width:150px;height:16px;background:#a8231a;border-radius:8px;transform-origin:left bottom;animation:ouvre 3s ease-in-out infinite alternate}
+@keyframes ouvre{0%,30%{transform:rotate(0)}100%{transform:rotate(-38deg)}}
+.acc{position:absolute;bottom:130px;border-radius:50%;animation:sort 3s ease-in-out infinite alternate}
+.acc.q{right:130px;width:16px;height:44px;border-radius:9px 9px 6px 6px;background:#FFC93C}
+.acc.r{right:86px;width:36px;height:36px;border:7px solid #1E2BB8;background:none}
+.acc.d{right:40px;width:30px;height:24px;background:#16163A;clip-path:polygon(0 0,100% 0,60% 50%,100% 100%,0 100%,40% 50%)}
+@keyframes sort{0%,40%{transform:translateY(60px) scale(.4);opacity:0}100%{transform:none;opacity:1}}
+</style>
+<article class="carte b">
+<div class="scene">
+<span class="badge" style="background:#F1F0EC">B · La valise</span>
+<p class="titre">Un spectacle qui tient dans une <em>valise</em></p>
+<div class="couv"></div><div class="valise"></div><i class="acc q"></i><i class="acc r"></i><i class="acc d"></i>
+</div>
+<div class="corps">
+<p><b>Ambiance.</b> Coulisses lumineuses sur fond blanc : accessoires de cirque détourés en couleurs vives, ombres douces, comme un beau catalogue d'accessoires.</p>
+<div class="pal">
+<span style="background:#fff">Fond dominant<br>#FFFFFF</span>
+<span style="background:#F1F0EC">2e fond<br>#F1F0EC</span>
+<span style="background:#16163A;color:#fff">Encre<br>#16163A</span>
+<span style="background:#C42A1F;color:#fff">Accent boutons<br>#C42A1F · 5,7:1</span>
+</div>
+<p><b>Titres.</b> Rubik très grasse, arrondie ; un mot en rouge sur l'ouverture et sur deux titres au plus. Texte : Plus Jakarta Sans.</p>
+<div class="moment"><b>Le moment · « La valise de Monsieur Ben »</b>Le visiteur ouvre la valise en défilant : balles, quilles, diabolo, anneaux, assiettes chinoises et foulards en sortent un à un, chacun avec l'atelier où on l'apprend. Il comprend qu'un spectacle tient dans une valise : montage 5 min après pré-montage, scène de 12 × 15 pi, 50 à 60 min, son inclus à l'école. Il peut ensuite choisir son spectacle.</div>
+<div class="tags"><span>ce qu'il y a derrière ou dessous</span><span>scène au défilement · 3 écrans</span><span>2e section</span><span>remplace « Mes services »</span></div>
+<p><b>Téléphone.</b> Valise vue de face, accessoires qui sortent en colonne, un par demi-écran.</p>
+<h3>PLAN DE L'ACCUEIL (LE CARNET)</h3>
+<ol><li>Ouverture : Monsieur Ben et l'accroche</li><li>Le moment : la valise</li><li>Spectacles par public (filtres)</li><li>Ateliers</li><li>Témoignages</li><li>L'agence</li><li>Soumission</li></ol>
+<p><b>Petites animations.</b> Diabolo qui roule sur le soulignement d'un titre, foulards qui tombent au ralenti sur les témoignages, assiette chinoise qui tourne sur la carte Ateliers.</p>
+<p><b>Niveau visé.</b> Cool Canyoning (une scène qui raconte le métier en défilant).</p>
+</div>
+</article>
+
+<!-- C -->
+<style>
+.c .scene{background:#14152E;color:#F3E9D8}
+.c .titre{font:400 clamp(32px,3.8vw,48px)/1 Caprasimo,serif;margin:6px 0 0;max-width:11ch}
+.guir{position:absolute;left:0;right:0;top:0;height:40px}
+.guir i{position:absolute;top:14px;width:9px;height:9px;border-radius:50%;background:#FF8A3D;box-shadow:0 0 14px #FF8A3D;animation:luit 1.6s ease-in-out infinite alternate}
+@keyframes luit{from{opacity:.25}to{opacity:1}}
+.carte-qc{position:absolute;right:22px;bottom:20px;width:220px;height:170px}
+.carte-qc svg{width:100%;height:100%}
+.bond{position:absolute;width:14px;height:14px;border-radius:50%;background:#FF8A3D;offset-path:path("M20 140 Q50 40 80 120 Q110 30 140 100 Q170 20 200 60");animation:bond 4s linear infinite}
+@keyframes bond{from{offset-distance:0%}to{offset-distance:100%}}
+</style>
+<article class="carte c">
+<div class="scene">
+<div class="guir"><i style="left:6%"></i><i style="left:18%;animation-delay:-.4s"></i><i style="left:30%;animation-delay:-.8s"></i><i style="left:42%;animation-delay:-1.2s"></i><i style="left:54%;animation-delay:-.2s"></i><i style="left:66%;animation-delay:-.6s"></i><i style="left:78%;animation-delay:-1s"></i><i style="left:90%;animation-delay:-1.4s"></i></div>
+<span class="badge" style="margin-top:18px;background:#F3E9D8">C · Sous le chapiteau</span>
+<p class="titre">On a joué partout. Chez vous&nbsp;?</p>
+<div class="carte-qc"><svg viewBox="0 0 220 170" fill="none"><path d="M10 150 C60 130 90 110 120 90 S180 40 214 20" stroke="#F3E9D833" stroke-width="10" stroke-linecap="round"/><g fill="#F3E9D8"><circle cx="20" cy="140" r="4"/><circle cx="80" cy="120" r="4"/><circle cx="140" cy="100" r="4"/><circle cx="200" cy="60" r="4"/></g></svg><span class="bond"></span></div>
+</div>
+<div class="corps">
+<p><b>Ambiance.</b> Une nuit de chapiteau : bleu nuit, ampoules orangées, photos de scène chaudes. Les sections utiles (catalogue, formulaire) passent sur un fond crème clair.</p>
+<div class="pal">
+<span style="background:#14152E;color:#F3E9D8">Fond dominant<br>#14152E</span>
+<span style="background:#F3E9D8">2e fond (utile)<br>#F3E9D8</span>
+<span style="background:#2A2C55;color:#fff">Bande d'offre<br>#2A2C55</span>
+<span style="background:#FF8A3D;color:#14152E">Accent boutons<br>#FF8A3D · 7,6:1</span>
+</div>
+<p><b>Titres.</b> Caprasimo, une affiche de vacances des années 70, en minuscules, titres unis. Texte : DM Sans.</p>
+<div class="moment"><b>Le moment · « La tournée »</b>Le visiteur fait rebondir une balle de client en client sur la carte du Québec en défilant : La Tuque, Gatineau, Rivière-du-Loup, Waterloo, Laval… puis elle saute vers la Martinique, le Japon, la Suisse et la France. Il comprend qu'écoles, CPE, villes et entreprises de tout le Québec l'ont déjà reçu (33 clients nommés, 7 pays). Il peut ensuite demander sa soumission : « Soyez le prochain ».</div>
+<div class="tags"><span>le trajet</span><span>scène au défilement · 3 écrans</span><span>2e section</span><span>remplace « Clients satisfaits »</span></div>
+<p><b>Téléphone.</b> Carte en hauteur, la balle descend de ville en ville.</p>
+<h3>PLAN DE L'ACCUEIL (LE TERRITOIRE)</h3>
+<ol><li>Ouverture : photo de scène, guirlande qui s'allume</li><li>Le moment : la tournée</li><li>Spectacles</li><li>Ateliers</li><li>L'agence</li><li>Témoignages</li><li>Soumission</li></ol>
+<p><b>Petites animations.</b> Ampoules qui s'allument une à une au défilement, rideau de scène sur les ouvertures, billets d'entrée qui glissent sur les témoignages.</p>
+<p><b>Niveau visé.</b> Les Plus Hautes Eaux (spectacle, nuit, photos de scène).</p>
+</div>
+</article>
+</main>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spectacles · Bernard Lebel</title>
+<meta name="description" content="Dix spectacles de cirque, de jonglerie et de magie : jeune public et familles, petite enfance, aînés et temps des fêtes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://bernardlebel-maquette.vercel.app/spectacles">
+<style>:root{--fond:#1E2BB8;--texte:#FFFFFF;--voile-fond:#16163A;--ouverture-fond:#1E2BB8;--menu-fond:#1E2BB8}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Anybody';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Anybody secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Manrope secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#1E2BB8">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bernard Lebel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Spectacles · Bernard Lebel">
+<meta property="og:description" content="Dix spectacles de cirque, de jonglerie et de magie : jeune public et familles, petite enfance, aînés et temps des fêtes.">
+<meta property="og:url" content="https://bernardlebel-maquette.vercel.app/spectacles">
+<meta property="og:image" content="https://bernardlebel-maquette.vercel.app/assets/partage/spectacles-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une valise de cuir ouverte sur une petite scène, des quilles qui en dépassent">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PerformingGroup","name":"Bernard Lebel","alternateName":"Monsieur Ben","url":"https://bernardlebel-maquette.vercel.app/","telephone":"+1-514-937-6702","email":"info@bernardlebel.ca","areaServed":"Québec","description":"Jongleur, magicien, agent d'artistes et concepteur d'ateliers de cirque au Québec : spectacles pour écoles, CPE, camps de jour, municipalités, festivals, aînés et entreprises.","sameAs":["https://www.facebook.com/bernard.lebel.58","https://www.youtube.com/@bernardlebel9907"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Spectacles</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-jongle"><span class="ob ob1"></span><span class="ob ob2"></span><span class="ouverture-balle" data-ouverture-objet></span></div>
+  <p class="ouverture-nom">Bernard Lebel</p>
+  <p class="ouverture-ligne">Jongleur · magicien · agent d&#39;artistes</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Bernard Lebel" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="40" height="40"><span class="entete-nom">Bernard Lebel</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/spectacles" data-libelle="Spectacles" aria-current="page">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission">Soumission</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Demander une soumission</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/spectacles" class="menu-lien" data-libelle="Spectacles" aria-current="page">Spectacles</a></li><li style="--i:2"><a href="/ateliers" class="menu-lien" data-libelle="Ateliers">Ateliers</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li style="--i:4"><a href="/soumission" class="menu-lien" data-libelle="Soumission">Soumission</a></li></ul>
+  <p><a class="bouton" href="tel:+15149376702">Appeler 514 937-6702</a></p>
+  <p class="menu-region">Partout au Québec</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-spectacles" id="debut">
+  <div>
+    <p class="surtitre">Dix spectacles, de 6 à 99 ans</p>
+    <h1 class="ouv-titre"><span class="tl" data-effet="lettres-qui-s-etirent">Dix</span> <span class="tl" data-effet="lettres-qui-s-etirent">spectacles</span></h1>
+    <p class="ouv-texte">Jonglerie, magie, clownerie et monocycle : chaque spectacle est calibré pour son public.</p>
+    <p class="ouv-actions"><a href="/soumission?type=spectacle" class="bouton" data-libelle="Soumission" data-action-principale data-survol="magnetique">Demander un spectacle</a><span class="ouv-info" data-info-cle>Durées de 45 à 60 min pour les spectacles fichés</span></p>
+  </div>
+  <figure class="media ouv-media" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:58% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/spectacles-ouverture-mobile-640.webp 640w, /assets/images/grok/spectacles-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/spectacles-ouverture-1280.webp" srcset="/assets/images/grok/spectacles-ouverture-640.webp 640w, /assets/images/grok/spectacles-ouverture-1280.webp 1280w, /assets/images/grok/spectacles-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Une valise de cuir ouverte sur une petite scène, avec des quilles et un chapeau melon" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<div class="filtres fond-blanc" role="group" aria-label="Filtrer par public">
+  <ul><li><button type="button" class="filtre" data-filtre="tous" aria-pressed="true">Tous</button></li><li><button type="button" class="filtre" data-filtre="famille" aria-pressed="false">Jeune public et familles</button></li><li><button type="button" class="filtre" data-filtre="petite" aria-pressed="false">Petite enfance</button></li><li><button type="button" class="filtre" data-filtre="aines" aria-pressed="false">Aînés</button></li><li><button type="button" class="filtre" data-filtre="noel" aria-pressed="false">Noël</button></li></ul>
+</div>
+<section class="catalogue fond-blanc" id="catalogue">
+  <div class="conteneur">
+    <h2 class="visuellement-cache">Dix spectacles, de 6 à 99 ans</h2>
+    <ul class="affiches">
+      <li class="affiche" id="valises" data-publics="famille">
+        <figure class="media affiche-visuel" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spec-valises-1168.webp" srcset="/assets/images/spec-valises-480.webp 480w, /assets/images/spec-valises-640.webp 640w, /assets/images/spec-valises-1168.webp 1168w" sizes="(max-width: 620px) 92vw, (max-width: 1000px) 46vw, 30vw" alt="Monsieur Ben ouvre sa valise devant un mur de briques" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="affiche-corps">
+          <p class="affiche-public">Tous publics · écoles, services de garde, municipalités</p>
+          <h3>M. Ben sort ses valises</h3>
+          <p>Spectacle passe-partout mêlant jonglerie, magie et humour, très adaptable.</p>
+          <dl class="affiche-fiche"><div><dt>Public</dt><dd>Primaire (4 à 12 ans) et familles</dd></div><div><dt>Durée</dt><dd>50 à 60 min</dd></div><div><dt>Au programme</dt><dd>Jonglerie énergique, diabolo, magie loufoque, équilibre ; des spectateurs deviennent assistants</dd></div><div><dt>Versions</dt><dd>Cirque 85 % et magie 15 %, ou cirque 60 % et magie 40 %</dd></div></dl>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=M.%20Ben%20sort%20ses%20valises" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="apprenti" data-publics="famille">
+        <figure class="media affiche-visuel" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spec-apprenti-1168.webp" srcset="/assets/images/spec-apprenti-480.webp 480w, /assets/images/spec-apprenti-640.webp 640w, /assets/images/spec-apprenti-1168.webp 1168w" sizes="(max-width: 620px) 92vw, (max-width: 1000px) 46vw, 30vw" alt="Le mentor et son apprenti, ébahis, dans le décor coloré du spectacle" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="affiche-corps">
+          <p class="affiche-public">Jeune public et familles</p>
+          <h3>L&#39;apprenti et son mentor !</h3>
+          <p>Un cirque sur la transmission et les apprentissages, porteur de belles valeurs.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=L&#39;apprenti%20et%20son%20mentor%20!" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="cousins" data-publics="famille">
+        <figure class="media affiche-visuel" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spec-cousins-1168.webp" srcset="/assets/images/spec-cousins-480.webp 480w, /assets/images/spec-cousins-640.webp 640w, /assets/images/spec-cousins-1168.webp 1168w" sizes="(max-width: 620px) 92vw, (max-width: 1000px) 46vw, 30vw" alt="Les Cousins sur leurs monocycles, des quilles rouges dans les mains" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="affiche-corps">
+          <p class="affiche-public">Jeune public et familles</p>
+          <h3>Les Cousins</h3>
+          <p>Un duo de jonglerie, de jeux de mots et d&#39;interaction, dans une ambiance familiale.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=Les%20Cousins" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="mario" data-publics="famille">
+        <figure class="media affiche-visuel" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spec-mario-1168.webp" srcset="/assets/images/spec-mario-480.webp 480w, /assets/images/spec-mario-640.webp 640w, /assets/images/spec-mario-1168.webp 1168w" sizes="(max-width: 620px) 92vw, (max-width: 1000px) 46vw, 30vw" alt="Mario tient un canard blanc, Bernard tient ses quilles" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="affiche-corps">
+          <p class="affiche-public">Tout public</p>
+          <h3>Mario, Mario, Bernard, Bernard</h3>
+          <p>De la magie avec des animaux et de la jonglerie comique.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=Mario%2C%20Mario%2C%20Bernard%2C%20Bernard" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="zebulon" data-publics="famille">
+        <div class="affiche-dessin" data-visuel><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="92" r="22" fill="none" stroke="#fff" stroke-width="7"/><path d="M60 92V40" stroke="#fff" stroke-width="7"/><rect x="44" y="30" width="32" height="10" rx="5" fill="#FFC93C"/><circle cx="34" cy="14" r="8" fill="#FF5A3C"/><circle cx="60" cy="8" r="8" fill="#FFC93C"/><circle cx="86" cy="14" r="8" fill="#fff"/></svg></div>
+        <div class="affiche-corps">
+          <p class="affiche-public">Jeune public et familles</p>
+          <h3>M. Zébulon et Philémon</h3>
+          <p>La suite de L&#39;apprenti et son mentor : Philémon devient le partenaire de Monsieur Zébulon. Cirque, jonglerie, diabolos et monocycles, dans une aventure entièrement autonome.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=M.%20Z%C3%A9bulon%20et%20Phil%C3%A9mon" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="mille-et-un-tours" data-publics="petite">
+        <figure class="media affiche-visuel" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spec-mille-1168.webp" srcset="/assets/images/spec-mille-480.webp 480w, /assets/images/spec-mille-640.webp 640w, /assets/images/spec-mille-1168.webp 1168w" sizes="(max-width: 620px) 92vw, (max-width: 1000px) 46vw, 30vw" alt="Monsieur Ben, chapeau melon rouge et lunettes rondes, la main levée" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="affiche-corps">
+          <p class="affiche-public">Petite enfance · CPE et garderies</p>
+          <h3>Les 1001 tours de Monsieur Ben</h3>
+          <p>Monsieur Ben est jongleur, magicien et clown : un spectacle participatif où les assistants deviennent complices de ses exploits.</p>
+          <dl class="affiche-fiche"><div><dt>Public</dt><dd>8 ans et moins : CPE, garderies, écoles primaires, familles</dd></div><div><dt>Durée</dt><dd>45 à 60 min</dd></div><div><dt>Au programme</dt><dd>Numéros musicaux et numéros de participation</dd></div></dl>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=Les%201001%20tours%20de%20Monsieur%20Ben" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="en-visite" data-publics="aines">
+        <figure class="media affiche-visuel" data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/spec-visite-1168.webp" srcset="/assets/images/spec-visite-480.webp 480w, /assets/images/spec-visite-640.webp 640w, /assets/images/spec-visite-1168.webp 1168w" sizes="(max-width: 620px) 92vw, (max-width: 1000px) 46vw, 30vw" alt="Bernard Lebel au micro devant des accessoires de cirque" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="affiche-corps">
+          <p class="affiche-public">Aînés · résidences et CHSLD</p>
+          <h3>Monsieur Ben en visite</h3>
+          <p>Un fantaisiste espiègle qui jongle, amuse et surprend avec humour et magie.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=Monsieur%20Ben%20en%20visite" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="apprenti-noel" data-publics="noel">
+        <div class="affiche-dessin affiche-dessin--noel" data-visuel><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 8l14 32 35 4-26 23 8 34-31-18-31 18 8-34-26-23 35-4z" fill="#FFC93C"/><circle cx="60" cy="62" r="10" fill="#fff"/></svg></div>
+        <div class="affiche-corps">
+          <p class="affiche-public">Temps des fêtes</p>
+          <h3>L&#39;apprenti et son mentor, version Noël !</h3>
+          <p>Un spectacle de Noël amusant et drôle : deux comparses attendent l&#39;arrivée de Noël.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=L&#39;apprenti%20et%20son%20mentor%2C%20version%20No%C3%ABl%20!" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="cousin-noel" data-publics="noel">
+        <div class="affiche-dessin affiche-dessin--noel" data-visuel><svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M60 10v100M17 35l86 50M17 85l86-50"/><path d="M48 18l12 12 12-12M48 102l12-12 12 12"/></g><circle cx="60" cy="60" r="10" fill="#FFC93C"/></svg></div>
+        <div class="affiche-corps">
+          <p class="affiche-public">Temps des fêtes</p>
+          <h3>Cousin Cousin, Fêtons Noël !</h3>
+          <p>Jonglerie et monocycle pour le temps des fêtes.</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=Cousin%20Cousin%2C%20F%C3%AAtons%20No%C3%ABl%20!" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li><li class="affiche" id="noel-monsieur-ben" data-publics="noel">
+        <div class="affiche-dessin affiche-dessin--noel" data-visuel><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="16" y="46" width="88" height="62" rx="6" fill="#FFC93C"/><rect x="10" y="34" width="100" height="18" rx="5" fill="#fff"/><path d="M60 34v74" stroke="#1E2BB8" stroke-width="10"/><path d="M60 34c-10-22-32-22-30-8 2 10 30 8 30 8zm0 0c10-22 32-22 30-8-2 10-30 8-30 8z" fill="#fff"/></svg></div>
+        <div class="affiche-corps">
+          <p class="affiche-public">Temps des fêtes</p>
+          <h3>Fêtons Noël avec Monsieur Ben</h3>
+          <p>Bonne humeur et magie du temps des fêtes garanties !</p>
+          <p class="affiche-sans">Durée et fiche technique envoyées avec la soumission.</p>
+          <p class="affiche-actions"><a href="/soumission?type=spectacle&amp;choix=F%C3%AAtons%20No%C3%ABl%20avec%20Monsieur%20Ben" class="bouton bouton--petit" data-libelle="Soumission">Demander ce spectacle</a></p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="dosage" id="dosage">
+  <div class="conteneur dosage-grille">
+    <div>
+      <h2 class="titre-section" data-anime="lignes">Cirque ou magie : c&#39;est vous qui dosez</h2>
+      <p data-anime>M. Ben sort ses valises existe en deux versions. Même personnage, même histoire, contenus adaptés à l&#39;âge des enfants.</p>
+    </div>
+    <div data-effet="dosage-cirque-magie">
+      <div class="dosage-choix" role="group" aria-label="Cirque ou magie : c&#39;est vous qui dosez">
+        <button type="button" data-cirque="85" aria-pressed="true">Version cirque · 85/15</button>
+        <button type="button" data-cirque="60" aria-pressed="false">Version magie · 60/40</button>
+      </div>
+      <div class="jauge" aria-hidden="true"><span class="jauge-cirque"></span><span class="jauge-magie"></span></div>
+      <p class="jauge-valeurs" aria-live="polite"><span><b>85</b>&nbsp;% cirque</span><span><b>15</b>&nbsp;% magie</span></p>
+      <p class="jauge-legende">Cirque : jonglerie, diabolo, équilibre · magie : magie loufoque</p>
+    </div>
+  </div>
+</section>
+<section class="fiche-tech fond-blanc" id="fiche-technique">
+  <div class="conteneur">
+    <div class="section-tete"><h2 class="titre-section" data-anime="lignes">La fiche technique, en bref</h2><p data-anime>Pour M. Ben sort ses valises et Les 1001 tours de Monsieur Ben.</p></div>
+    <ul class="fiche-grille" data-anime="cascade">
+      <li><strong>5 min</strong><span>45 à 90 min, ou 5 min après un pré-montage</span></li>
+      <li><strong>40 min</strong><span>40 min ; la scène se vide en 5 min</span></li>
+      <li><strong>12 × 15 pi</strong><span>12 pi de profondeur, 15 pi de largeur, 10 pi de haut</span></li>
+      <li><strong>Son</strong><span>Micros-casques fournis ; sonorisation incluse en milieu scolaire</span></li>
+    </ul>
+  </div>
+</section>
+<section class="fin-courte" id="demander">
+  <div class="conteneur">
+    <div><h2 data-anime="lignes">Un spectacle en tête ?</h2><p data-anime>Dites-nous la date, le lieu et l&#39;âge du public.</p></div>
+    <a href="/soumission?type=spectacle" class="bouton" data-libelle="Soumission">Demander une soumission</a>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom"><img src="/assets/images/logo.svg" alt="" width="48" height="48"><strong>Bernard Lebel</strong></p>
+      <p>Spectacles de cirque, ateliers et artistes pour les écoles, les CPE, les camps de jour, les villes, les festivals, les aînés et les entreprises.</p>
+    </div>
+    <div>
+      <p><strong>Partout au Québec</strong></p>
+      <p><a href="tel:+15149376702">514 937-6702</a><br><a href="mailto:info@bernardlebel.ca">info@bernardlebel.ca</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/spectacles" data-libelle="Spectacles" aria-current="page">Spectacles</a></li><li><a href="/ateliers" data-libelle="Ateliers">Ateliers</a></li><li><a href="/agence" data-libelle="Agence d&#39;artistes">Agence d&#39;artistes</a></li><li><a href="/soumission" data-libelle="Soumission">Soumission</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre Bernard</strong></p>
+      <ul>
+        <li><a href="https://www.facebook.com/bernard.lebel.58" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.youtube.com/@bernardlebel9907" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p>© Bernard Lebel</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+15149376702">Appeler</a>
+  <a class="bouton" href="/soumission" data-libelle="Soumission" data-soumission-lien>Soumission</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "client": "Bernard Lebel",
+  "activite": "formation",
+  "direction": "A · Le numéro",
+  "date": "2026-12-11T12:36:24.512Z",
+  "images": [
+    {
+      "nom": "spectacles-ouverture",
+      "fichier": "spectacles-ouverture.jpg",
+      "page": "Spectacles",
+      "emplacement": "ouverture de la page Spectacles (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A small empty stage with a deep cobalt blue velvet curtain behind, a single soft warm spotlight from above on an old brown leather suitcase standing open on the wooden boards, three white and red juggling clubs sticking out of it, a black bowler hat resting on its lid, a few colourful juggling balls on the floor, nobody, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "spectacles-ouverture",
+      "fichier": "spectacles-ouverture-mobile.jpg",
+      "page": "Spectacles",
+      "emplacement": "ouverture de la page Spectacles (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A small empty stage with a deep cobalt blue velvet curtain behind, a single soft warm spotlight from above on an old brown leather suitcase standing open on the wooden boards, three white and red juggling clubs sticking out of it, a black bowler hat resting on its lid, a few colourful juggling balls on the floor, nobody, no people. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ateliers-ouverture",
+      "fichier": "ateliers-ouverture.jpg",
+      "page": "Ateliers",
+      "emplacement": "bandeau d'ouverture de la page Ateliers (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop",
+        "mécanismes"
+      ],
+      "consigne": "Top-down flat lay of circus workshop gear neatly arranged on cobalt blue gym mats: silk juggling scarves in yellow, red and white, juggling balls, flat juggling rings, juggling clubs, a red diabolo with its two hand sticks and string, spinning plates with their sticks, two small hula hoops, generous empty mat space, no people, no hands. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. The assembly shown complete and mechanically accurate, every part mounted exactly as on a real working machine, nothing floating or held loose by hand; or the parts lying still on the bench, not assembled. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ateliers-ouverture",
+      "fichier": "ateliers-ouverture-mobile.jpg",
+      "page": "Ateliers",
+      "emplacement": "bandeau d'ouverture de la page Ateliers (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop",
+        "mécanismes"
+      ],
+      "consigne": "Top-down flat lay of circus workshop gear neatly arranged on cobalt blue gym mats: silk juggling scarves in yellow, red and white, juggling balls, flat juggling rings, juggling clubs, a red diabolo with its two hand sticks and string, spinning plates with their sticks, two small hula hoops, generous empty mat space, no people, no hands. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. The assembly shown complete and mechanically accurate, every part mounted exactly as on a real working machine, nothing floating or held loose by hand; or the parts lying still on the bench, not assembled. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-chez-vous",
+      "fichier": "accueil-chez-vous.jpg",
+      "page": "Accueil",
+      "emplacement": "section « Chez vous » de l'accueil (le spectacle s'installe dans votre salle) (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "An empty generic school multipurpose room with a pale wooden floor and tall windows, soft daylight, a few circus props laid out in the middle of the floor ready for a show: a small open leather suitcase, three juggling clubs, a diabolo, two spinning plates, a short stack of rings, wide empty space around, nobody, no people, no signs on the walls. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-chez-vous",
+      "fichier": "accueil-chez-vous-mobile.jpg",
+      "page": "Accueil",
+      "emplacement": "section « Chez vous » de l'accueil (le spectacle s'installe dans votre salle) (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "An empty generic school multipurpose room with a pale wooden floor and tall windows, soft daylight, a few circus props laid out in the middle of the floor ready for a show: a small open leather suitcase, three juggling clubs, a diabolo, two spinning plates, a short stack of rings, wide empty space around, nobody, no people, no signs on the walls. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "soumission-fond",
+      "fichier": "soumission-fond.jpg",
+      "page": "Soumission",
+      "emplacement": "colonne illustrée de la page Soumission",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Still life on a flat cobalt blue paper backdrop: a black bowler hat, a pair of round tortoiseshell glasses and a bright red bow tie arranged loosely, two juggling balls beside them, soft daylight from the left, a clean modern studio photograph, no people, no hands. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "tête de la page 404",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single white juggling club lying alone on the wooden boards of an empty small stage, in a soft pool of warm light, three colourful juggling balls rolling away out of focus towards the right edge, deep cobalt blue curtain in the background, nobody, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Warm natural-light editorial photography, 35mm film look, joyful, playful and clean mood, palette of cobalt blue, sunflower yellow, tomato red and clean white, bright soft daylight with gentle shadows, tactile painted wood, satin fabric, matte rubber and worn leather, set in a bright multipurpose room on a bright spring afternoon, gentle shallow depth of field, calm, reassuring and friendly, generous empty space. No brand logo on any device, no readable screen, no readable notebook, no teacher or learner face, no diploma, no certificate, no children unless the plan asks for hands only. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

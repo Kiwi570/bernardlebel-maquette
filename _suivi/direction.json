@@ -1,0 +1,13 @@
+{
+  "nom": "A · Le numéro",
+  "client": "bernardlebel",
+  "ambiance": "joyful, playful and clean",
+  "palette": "cobalt blue, sunflower yellow, tomato red and clean white",
+  "lumiere": "bright soft daylight with gentle shadows",
+  "matieres": "painted wood, satin fabric, matte rubber and worn leather",
+  "saison": "a bright spring afternoon",
+  "lieu": "a bright multipurpose room",
+  "sujet": "colourful circus juggling props",
+  "lieux_reels": ["Laval", "Saint-Eustache", "Saint-Germain-de-Grantham", "Montréal", "Waterloo", "Terrebonne", "Fabreville", "Saint-Guillaume", "Dorval", "La Tuque", "Gatineau", "Rivière-du-Loup", "Brossard", "Nominingue", "Québec", "Martinique", "Japon", "Suisse", "France", "Arabie saoudite", "Saint-Pierre-et-Miquelon"],
+  "lieu_du_client": []
+}
